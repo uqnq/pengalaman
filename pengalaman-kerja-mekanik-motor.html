@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jejak Oli & Keringat: Pengalaman Kerja Mekanik Motor</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <meta name="description" content="Kisah nyata dan mendalam tentang pengalaman kerja seorang mekanik motor, suka duka, tantangan, dan pembelajaran tak henti di dunia roda dua.">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Open+Sans:wght@300;400;600;700&display=swap');
+
+        :root {
+            --primary-bg: hsl(200, 100%, 98%); /* Sangat terang, hint biru */
+            --secondary-bg: hsl(190, 80%, 96%); /* Lebih terang, hint hijau */
+            --text-color: hsl(210, 20%, 25%); /* Abu-abu gelap sejuk */
+            --heading-color: hsl(200, 70%, 30%); /* Biru gelap kebiruan */
+            --accent-color: hsl(190, 70%, 50%); /* Teal cerah */
+            --border-color: hsl(200, 30%, 85%); /* Abu-abu muda sejuk */
+            --shadow-light: rgba(0, 0, 0, 0.05);
+            --shadow-medium: rgba(0, 0, 0, 0.1);
+        }
+
+        /* Reset dan Basis */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--primary-bg);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            font-size: 1.05rem; /* Ukuran font dasar yang nyaman */
+            padding: 20px;
+        }
+
+        /* Kontainer Utama */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 30px 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px var(--shadow-light);
+            transition: all 0.3s ease;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            color: var(--heading-color);
+            font-size: 2.8em;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        h1 span {
+            color: var(--accent-color);
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: var(--text-color);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Konten Utama (Main) */
+        main {
+            padding-bottom: 40px;
+        }
+
+        section {
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 1px dashed var(--border-color);
+        }
+
+        section:last-of-type {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        h2 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            color: var(--heading-color);
+            font-size: 2em;
+            margin-bottom: 25px;
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            line-height: 1.3;
+        }
+
+        h3 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            color: var(--heading-color);
+            font-size: 1.5em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+
+        p {
+            margin-bottom: 1.2em;
+            text-align: justify;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 20px;
+            margin-bottom: 1.5em;
+        }
+
+        ul li {
+            position: relative;
+            margin-bottom: 0.8em;
+            padding-left: 20px;
+        }
+
+        ul li::before {
+            content: '•';
+            color: var(--accent-color);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        /* Gambar SVG */
+        .svg-container {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .svg-container svg {
+            max-width: 150px;
+            height: auto;
+            color: var(--accent-color);
+            transition: transform 0.3s ease;
+            display: block; /* Memastikan SVG menjadi blok untuk margin auto */
+            margin: 0 auto; /* Tengah secara horizontal */
+        }
+
+        .svg-container svg:hover {
+            transform: translateY(-5px) scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.9em;
+            color: var(--text-color);
+            opacity: 0.8;
+        }
+
+        /* Responsiveness */
+        @media (max-width: 768px) {
+            body {
+                padding: 15px;
+                font-size: 1rem;
+            }
+            .container {
+                padding: 25px 15px;
+                border-radius: 8px;
+            }
+            h1 {
+                font-size: 2.2em;
+            }
+            h2 {
+                font-size: 1.7em;
+                padding-left: 10px;
+            }
+            h3 {
+                font-size: 1.3em;
+            }
+            header p {
+                font-size: 1em;
+            }
+            .svg-container {
+                margin: 30px 0;
+            }
+            .svg-container svg {
+                max-width: 100px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.8em;
+            }
+            h2 {
+                font-size: 1.5em;
+            }
+            h3 {
+                font-size: 1.2em;
+            }
+            body {
+                padding: 10px;
+            }
+            .container {
+                padding: 20px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Jejak Oli dan Keringat: <br>Kisah Nyata <span>Pengalaman Kerja Mekanik Motor</span></h1>
+            <p>Sebuah perjalanan mendalam menelusuri suka duka, tantangan, dan kepuasan menjadi seorang pahlawan di balik setiap deru mesin roda dua.</p>
+        </header>
+
+        <main>
+            <section>
+                <h2>Pengantar: Lebih dari Sekadar Memperbaiki Mesin</h2>
+                <p>Menjadi seorang mekanik motor seringkali dipandang sebagai pekerjaan yang kotor, penuh oli, dan bising. Namun, bagi mereka yang telah lama berkecimpung di dalamnya, profesi ini adalah panggilan, sebuah seni, dan sebuah dedikasi tanpa henti. Pengalaman kerja mekanik motor adalah kisah tentang bagaimana tangan-tangan terampil mengubah potongan logam menjadi melodi, mengembalikan harapan pada pemilik kendaraan, dan menjamin keselamatan di jalan. Artikel ini akan membawa Anda masuk ke dalam dunia tersebut, menyingkap seluk-beluknya, dari hari-hari pertama yang penuh kebingungan hingga menjadi ahli yang dihormati.</p>
+
+                <p>Profesi mekanik motor bukanlah sekadar keterampilan teknis semata. Ia melibatkan intuisi, kesabaran, daya analisis yang tajam, dan kemampuan beradaptasi dengan teknologi yang terus berkembang. Setiap motor yang datang ke bengkel membawa kisahnya sendiri—kisah perjalanan, masalah, dan terkadang, harapan untuk dihidupkan kembali. Mekanik adalah penerjemah bahasa mesin, memahami keluhan tanpa kata, dan memberikan solusi yang tepat. Ini adalah pekerjaan yang menuntut fisik dan mental, namun menawarkan kepuasan tak ternilai saat sebuah motor yang tadinya mati kini kembali menderu di jalanan.</p>
+
+                <div class="svg-container">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" alt="Ilustrasi sepeda motor dengan kunci pas dan roda gigi">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/><path d="M15.5 8.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5S17 10.83 17 10s-.67-1.5-1.5-1.5zm-7 0c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5S10 10.83 10 10s-.67-1.5-1.5-1.5zm4.94 4.54c.73.57 1.25 1.43 1.25 2.46H9.31c0-1.03.52-1.89 1.25-2.46l.87-.68.87.68c.73.57 1.25 1.43 1.25 2.46H9.31c0-1.03.52-1.89 1.25-2.46zM12 7c-2.76 0-5 2.24-5 5h10c0-2.76-2.24-5-5-5zM12 18c-3.31 0-6-2.69-6-6h12c0 3.31-2.69 6-6 6z"/>
+                    </svg>
+                </div>
+            </section>
+
+            <section>
+                <h2>Awal Mula: Dari Rasa Penasaran hingga Sentuhan Pertama</h2>
+                <p>Setiap mekanik memiliki cerita awal yang unik. Bagi banyak dari kami, ketertarikan pada motor dimulai sejak usia muda. Aroma oli yang khas, gemuruh mesin yang memacu adrenalin, dan bentuk motor yang gagah selalu menjadi daya tarik yang kuat. Pengalaman kerja mekanik motor seringkali berawal dari rasa penasaran yang mendalam, keinginan untuk memahami bagaimana sebuah mesin bekerja, dan dorongan untuk mengutak-atik.</p>
+
+                <p>Saya ingat betul, saat pertama kali menginjakkan kaki di bengkel, dunia serasa berputar lebih cepat. Bengkel sederhana di sudut jalan itu, dengan dinding yang dihiasi poster-poster motor balap dan rak-rak penuh suku cadang, menjadi "sekolah" pertama saya. Saya memulai sebagai tukang bersih-bersih, mengamati para senior yang tangannya cekatan membongkar dan merakit mesin. Pertanyaan demi pertanyaan tak henti meluncur dari mulut saya, dijawab dengan senyum sabar dan terkadang, dengan omelan ringan untuk fokus pada tugas. Belajar dari nol, tanpa latar belakang pendidikan teknik formal, adalah tantangan besar. Saya harus belajar nama setiap baut, fungsi setiap komponen, dan teknik dasar membersihkan karburator hanya dengan melihat dan mencoba.</p>
+
+                <p>Magang, atau lebih tepatnya "ikut-ikutan" di bengkel, adalah fase krusial dalam pengalaman kerja mekanik motor saya. Saya belajar bagaimana membedakan suara mesin yang sehat dari yang bermasalah, bagaimana mengencangkan baut tanpa merusak ulir, dan yang terpenting, bagaimana menghormati setiap bagian dari sebuah motor. Kesalahan sering terjadi—mulai dari salah pasang mur, kehilangan baut kecil yang penting, hingga lupa mengencangkan sesuatu yang vital. Setiap kesalahan adalah pelajaran berharga yang terekam kuat di memori, membentuk fondasi kehati-hatian dan ketelitian yang sangat diperlukan dalam profesi ini. Ini bukan hanya tentang belajar teori, tapi juga tentang mengembangkan "rasa" terhadap mesin.</p>
+
+                <h3>Tantangan Hari-hari Pertama</h3>
+                <ul>
+                    <li><strong>Memahami Terminologi:</strong> Banyak istilah teknis yang asing, butuh waktu untuk menguasai.</li>
+                    <li><strong>Mengenal Alat:</strong> Dari kunci pas, obeng, tang, hingga alat khusus, setiap alat punya kegunaan dan cara pakai yang tepat.</li>
+                    <li><strong>Koordinasi Tangan-Mata:</strong> Membongkar dan memasang kembali komponen kecil memerlukan ketelitian dan ketangkasan.</li>
+                    <li><strong>Mengatasi Frustrasi:</strong> Saat masalah tidak terpecahkan atau bagian sulit dibuka, kesabaran diuji.</li>
+                    <li><strong>Kebersihan:</strong> Berhadapan dengan oli, gemuk, dan kotoran adalah bagian tak terpisahkan. Belajar mengelola kebersihan diri dan area kerja.</li>
+                </ul>
+
+                <p>Pengalaman ini mengajarkan saya bahwa menjadi mekanik bukan hanya tentang kemampuan memegang kunci, melainkan tentang kemampuan memecahkan masalah, kesabaran yang tak terbatas, dan semangat belajar yang tak pernah padam. Setiap motor yang datang adalah sebuah teka-teki, dan setiap keberhasilan dalam memperbaikinya adalah kemenangan kecil yang memicu semangat untuk terus mendalami ilmu permesinan.</p>
+            </section>
+
+            <section>
+                <h2>Ragam Pekerjaan: Spektrum Tugas Seorang Mekanik Motor</h2>
+                <p>Dunia mekanik motor sangat luas. Bukan hanya tentang "ganti oli" atau "benerin ban kempes." Pengalaman kerja mekanik motor mencakup spektrum tugas yang sangat beragam, dari perawatan rutin yang sederhana hingga perbaikan mesin yang sangat kompleks, bahkan restorasi total. Setiap hari membawa tantangan baru, membutuhkan serangkaian keterampilan yang berbeda.</p>
+
+                <h3>1. Servis Rutin dan Perawatan Preventif</h3>
+                <p>Ini adalah tulang punggung dari pekerjaan bengkel. Servis rutin adalah proses pemeriksaan dan penggantian komponen yang habis pakai secara berkala untuk menjaga performa dan memperpanjang umur motor. Meskipun terlihat sederhana, presisi dan ketelitian sangat penting.</p>
+                <ul>
+                    <li><strong>Penggantian Oli Mesin:</strong> Bukan sekadar menguras dan mengisi, tapi juga memilih jenis oli yang tepat sesuai spesifikasi motor, memeriksa filter oli, dan memastikan tidak ada kebocoran. Edukasi kepada pelanggan tentang pentingnya penggantian oli secara teratur adalah bagian dari tugas.</li>
+                    <li><strong>Pemeriksaan dan Penggantian Busi:</strong> Busi adalah jantung pengapian. Pemeriksaan kondisi elektroda, celah busi, dan penggantian jika sudah aus atau kotor adalah standar. Busi yang tepat sangat mempengaruhi performa dan efisiensi bahan bakar.</li>
+                    <li><strong>Pembersihan Filter Udara:</strong> Filter udara yang kotor dapat menghambat aliran udara ke mesin, mengurangi tenaga. Pembersihan atau penggantian filter secara teratur sangat krusial, terutama di lingkungan berdebu.</li>
+                    <li><strong>Pemeriksaan dan Penyetelan Rantai/V-belt:</strong> Ketegangan rantai yang tidak tepat dapat menyebabkan keausan dini pada gir dan rantai, bahkan bahaya putus. Pada motor matic, pemeriksaan V-belt dan roller sangat penting untuk transmisi yang halus.</li>
+                    <li><strong>Pemeriksaan Sistem Pengereman:</strong> Dari kampas rem, minyak rem, hingga selang rem dan kaliper. Memastikan rem berfungsi optimal adalah prioritas utama keselamatan. Termasuk bleeding (membuang udara) pada sistem rem hidrolik.</li>
+                    <li><strong>Pengecekan Cairan Lainnya:</strong> Air radiator, minyak rem, dan oli gardan (untuk matic) harus selalu berada pada level yang tepat dan dalam kondisi baik.</li>
+                    <li><strong>Penyetelan Karburator/Injeksi:</strong> Untuk motor karburator, penyetelan campuran udara-bahan bakar agar efisien. Untuk injeksi, pembersihan throttle body dan pengecekan sensor-sensor menggunakan alat khusus.</li>
+                </ul>
+
+                <p>Detail kecil dalam servis rutin, seperti momen pengencangan baut, penggunaan pelumas yang tepat, dan kebersihan area kerja, mencerminkan kualitas seorang mekanik. Pelanggan mungkin tidak melihat semua proses ini, tetapi mereka merasakan hasilnya dalam performa motor mereka.</p>
+
+                <div class="svg-container">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" alt="Ilustrasi kunci pas dan obeng bersilang">
+                        <path d="M22.7 19l-9.1-9.1c.9-2.3.4-4.9-1.5-6.8-2.2-2.2-5.9-2.2-8.1 0s-2.2 5.9 0 8.1c1.9 1.9 4.5 2.4 6.8 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.5zM6.5 13.5c-.8 0-1.5-.7-1.5-1.5s.7-1.5 1.5-1.5 1.5.7 1.5 1.5-.7 1.5-1.5 1.5zm2.5-2.5c0-1.7-1.3-3-3-3s-3 1.3-3 3 1.3 3 3 3 3-1.3 3-3z"/>
+                    </svg>
+                </div>
+
+                <h3>2. Perbaikan Kompleks dan Diagnosa Masalah</h3>
+                <p>Di sinilah keahlian sejati seorang mekanik diuji. Masalah kompleks membutuhkan analisis mendalam, pengalaman, dan terkadang, sedikit "detektif" di dalam diri.</p>
+                <ul>
+                    <li><strong>Turun Mesin (Overhaul):</strong> Pembongkaran mesin secara total untuk mengganti komponen vital seperti piston, ring piston, stang seher, bearing kruk as, klep, atau seal klep yang aus. Ini adalah pekerjaan yang sangat detail, membutuhkan ketelitian tinggi dalam pengukuran dan perakitan kembali. Sekrup yang salah posisi atau momen pengencangan yang tidak tepat dapat berakibat fatal.</li>
+                    <li><strong>Perbaikan Sistem Kelistrikan:</strong> Masalah kelistrikan seringkali menjadi yang paling menjengkelkan. Kabel putus, konektor longgar, relay rusak, atau CDI/ECU bermasalah dapat menyebabkan motor mogok, lampu tidak menyala, atau starter tidak berfungsi. Penggunaan multimeter dan diagram kelistrikan adalah alat utama di sini.</li>
+                    <li><strong>Troubleshooting Injeksi:</strong> Motor modern menggunakan sistem injeksi bahan bakar yang dikontrol ECU. Diagnosa masalah injeksi memerlukan alat scan khusus untuk membaca kode error dan menganalisis data sensor. Pembersihan injektor, pengecekan pompa bensin, dan sensor O2 adalah hal yang sering dilakukan.</li>
+                    <li><strong>Perbaikan Sistem Transmisi (Manual & Otomatis):</strong> Untuk motor manual, perbaikan kopling, kampas kopling, dan gigi transmisi. Untuk motor matic, penggantian roller, V-belt, kampas ganda, dan perbaikan area CVT (Continuously Variable Transmission).</li>
+                    <li><strong>Sistem Suspensi dan Kemudi:</strong> Penggantian seal shockbreaker, oli shock, perbaikan komstir (bearing kemudi), dan pengecekan lengan ayun. Ini penting untuk kenyamanan dan stabilitas berkendara.</li>
+                    <li><strong>Perbaikan Bodywork dan Rangka (Ringan):</strong> Terkadang melibatkan perbaikan minor pada bagian body yang retak, penyelarasan rangka yang sedikit bengkok akibat jatuh ringan, atau perbaikan dudukan yang patah.</li>
+                </ul>
+                <p>Setiap kali motor mogok di tengah jalan, pelanggan datang dengan wajah panik. Tugas kami bukan hanya memperbaiki motor, tetapi juga menenangkan pelanggan, menjelaskan masalah dengan bahasa yang mudah dipahami, dan memberikan estimasi yang jujur. Kepercayaan pelanggan adalah aset paling berharga.</p>
+
+                <h3>3. Diagnostik dan Pemecahan Masalah yang Tidak Biasa</h3>
+                <p>Terkadang, masalah pada motor tidak menunjukkan gejala yang jelas. Di sinilah "insting" mekanik berperan. Misalnya, suara aneh yang hanya muncul pada kecepatan tertentu, getaran misterius, atau performa yang menurun tanpa sebab yang jelas.</p>
+                <ul>
+                    <li><strong>Analisis Suara:</strong> Mendengarkan dengan seksama setiap deru, ketukan, atau desisan. Mekanik yang berpengalaman bisa membedakan suara bearing yang aus, klep yang longgar, atau rantai keteng yang kendor hanya dari pendengaran.</li>
+                    <li><strong>Pemeriksaan Visual Mendalam:</strong> Terkadang, retakan kecil pada selang vakum, kabel yang terkelupas, atau kotoran yang menyumbat saluran kecil bisa menjadi sumber masalah besar yang terlewatkan.</li>
+                    <li><strong>Pengujian Jalan (Test Ride):</strong> Seringkali, masalah hanya muncul saat motor dikendarai. Test ride adalah cara terbaik untuk merasakan langsung gejala yang dikeluhkan pelanggan dan memastikan perbaikan berhasil.</li>
+                    <li><strong>Membaca Data Injeksi:</strong> Menggunakan scan tool untuk membaca parameter mesin secara real-time (RPM, suhu mesin, tekanan manifold, injeksi bahan bakar) dapat membantu menemukan anomali yang tidak terlihat secara fisik.</li>
+                </ul>
+                <p>Momen paling memuaskan adalah ketika berhasil memecahkan masalah yang rumit, yang bahkan mekanik lain mungkin sudah menyerah. Rasanya seperti memenangkan pertandingan catur yang sulit, di mana setiap langkah diagnosa adalah strategi untuk mencapai solusi akhir.</p>
+            </section>
+
+            <section>
+                <h2>Alat dan Teknologi: Senjata Mekanik Modern</h2>
+                <p>Profesi mekanik motor telah berevolusi seiring dengan kemajuan teknologi kendaraan. Dulu, kunci pas dan obeng mungkin sudah cukup. Sekarang, pengalaman kerja mekanik motor juga melibatkan penggunaan alat-alat diagnostik canggih dan pemahaman mendalam tentang sistem elektronik.</p>
+
+                <h3>Alat-alat Esensial yang Tak Pernah Ketinggalan</h3>
+                <ul>
+                    <li><strong>Kunci Pas dan Kunci Ring:</strong> Set kunci standar dengan berbagai ukuran adalah fondasi dari setiap bengkel. Digunakan untuk mengencangkan dan melonggarkan baut serta mur.</li>
+                    <li><strong>Obeng:</strong> Berbagai jenis dan ukuran obeng (plus, minus, kembang) diperlukan untuk berbagai sekrup.</li>
+                    <li><strong>Tang:</strong> Tang kombinasi, tang lancip, tang potong, tang buaya—masing-masing punya fungsi spesifik.</li>
+                    <li><strong>Kunci Torsi:</strong> Penting untuk mengencangkan baut dengan momen yang tepat, mencegah kerusakan ulir atau kekencangan yang kurang optimal yang bisa berakibat fatal. Ini krusial pada bagian mesin yang presisi.</li>
+                    <li><strong>Multimeter:</strong> Alat ukur listrik untuk memeriksa tegangan, arus, dan resistansi pada sistem kelistrikan motor.</li>
+                    <li><strong>Kompresor Udara:</strong> Untuk membersihkan komponen, mengisi angin ban, dan mengoperasikan beberapa alat pneumatik.</li>
+                    <li><strong>Gerinda dan Bor:</strong> Untuk pekerjaan fabrikasi atau modifikasi minor.</li>
+                    <li><strong>Standar Paddock / Jack Stand:</strong> Untuk mengangkat motor agar lebih mudah diakses bagian bawahnya atau saat melepas roda.</li>
+                    <li><strong>Hidrolik Pengangkat Motor:</strong> Alat ini sangat membantu untuk kenyamanan kerja, memungkinkan mekanik bekerja pada ketinggian yang ergonomis.</li>
+                </ul>
+
+                <h3>Perkembangan Teknologi dan Alat Diagnostik</h3>
+                <p>Seiring dengan maraknya motor injeksi dan teknologi yang lebih canggih, mekanik modern harus menguasai alat-alat diagnostik elektronik:</p>
+                <ul>
+                    <li><strong>Scanner ECU (Engine Control Unit):</strong> Ini adalah alat wajib bagi mekanik motor injeksi. Scanner dapat membaca kode kerusakan (DTC - Diagnostic Trouble Code), melihat data sensor secara real-time, mengaktifkan komponen tertentu untuk pengujian, dan bahkan melakukan reset atau pemrograman ulang pada ECU. Pemahaman tentang sistem injeksi, sensor (seperti sensor TPS, MAP, IAT, O2), dan aktuator (injektor, pompa bensin) menjadi sangat penting.</li>
+                    <li><strong>Digital Stroboscope:</strong> Untuk memeriksa timing pengapian pada motor karburator atau untuk mendeteksi masalah pada pulser.</li>
+                    <li><strong>Gas Analyzer:</strong> Digunakan untuk mengukur emisi gas buang. Penting untuk penyetelan yang ramah lingkungan dan memenuhi standar emisi.</li>
+                    <li><strong>Alat Khusus (Special Tools):</strong> Setiap pabrikan motor seringkali memiliki alat khusus untuk membongkar atau merakit komponen tertentu yang tidak bisa dilakukan dengan alat universal. Contohnya, puller magnet, penahan kopling, atau kompresor klep.</li>
+                    <li><strong>Software dan Database Teknis:</strong> Akses ke manual servis elektronik, diagram kelistrikan, dan database masalah umum yang disediakan oleh pabrikan sangat membantu dalam diagnosa dan perbaikan.</li>
+                </ul>
+
+                <p>Investasi pada alat dan pelatihan adalah hal yang tidak bisa ditawar dalam pengalaman kerja mekanik motor di era modern. Mekanik yang tidak mengikuti perkembangan teknologi akan tertinggal dan kesulitan bersaing.</p>
+
+                <div class="svg-container">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" alt="Ilustrasi roda gigi yang berputar">
+                        <path d="M12 2c5.52 0 10 4.48 10 10s-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2zm0 2c-4.41 0-8 3.59-8 8s3.59 8 8 8 8-3.59 8-8-3.59-8-8-8zM12 6c-3.31 0-6 2.69-6 6h12c0-3.31-2.69-6-6-6zM12 10c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
+                    </svg>
+                </div>
+            </section>
+
+            <section>
+                <h2>Interaksi dengan Pelanggan: Membangun Kepercayaan</h2>
+                <p>Selain keahlian teknis, kemampuan berkomunikasi dan membangun hubungan baik dengan pelanggan adalah kunci sukses dalam pengalaman kerja mekanik motor. Pelanggan datang tidak hanya dengan motor yang rusak, tetapi juga dengan kekhawatiran, pertanyaan, dan ekspektasi.</p>
+
+                <h3>Komunikasi Efektif</h3>
+                <ul>
+                    <li><strong>Mendengarkan Keluhan dengan Seksama:</strong> Biarkan pelanggan menjelaskan masalahnya secara detail, bahkan jika terdengar tidak teknis. Informasi dari pelanggan bisa menjadi petunjuk awal yang berharga.</li>
+                    <li><strong>Menjelaskan Masalah dengan Jelas:</strong> Setelah diagnosa, jelaskan apa yang salah, mengapa itu terjadi, dan apa solusi yang diperlukan, menggunakan bahasa yang mudah dipahami tanpa terlalu banyak jargon teknis. Gunakan analogi jika perlu.</li>
+                    <li><strong>Transparansi Biaya:</strong> Berikan estimasi biaya yang jelas untuk suku cadang dan jasa. Jelaskan pilihan suku cadang (orisinal, aftermarket berkualitas) jika ada. Hindari "kejutan" biaya di akhir.</li>
+                    <li><strong>Memberikan Pilihan dan Rekomendasi:</strong> Kadang ada beberapa cara untuk mengatasi masalah. Berikan pilihan kepada pelanggan, beserta pro dan kontra dari setiap pilihan, serta rekomendasi terbaik dari sudut pandang profesional.</li>
+                    <li><strong>Memberikan Tips Perawatan:</strong> Edukasi pelanggan tentang cara menjaga motor mereka agar tidak mudah rusak lagi. Ini membangun kesan bahwa mekanik peduli, bukan hanya ingin mengambil keuntungan.</li>
+                </ul>
+
+                <h3>Membangun Kepercayaan dan Reputasi</h3>
+                <p>Kepercayaan adalah mata uang yang paling berharga di bengkel. Sekali kepercayaan luntur, sangat sulit untuk mendapatkannya kembali.</p>
+                <ul>
+                    <li><strong>Kejujuran:</strong> Jangan pernah membesar-besarkan masalah atau mengganti komponen yang sebenarnya masih baik. Kejujuran akan membawa pelanggan kembali dan merekomendasikan bengkel Anda.</li>
+                    <li><strong>Kualitas Pekerjaan:</strong> Setiap perbaikan harus dilakukan dengan standar tertinggi. Motor harus kembali ke pelanggan dalam kondisi lebih baik dari sebelumnya.</li>
+                    <li><strong>Garansi (jika ada):</strong> Berikan garansi untuk pekerjaan tertentu untuk menunjukkan tanggung jawab dan keyakinan pada kualitas pekerjaan.</li>
+                    <li><strong>Konsistensi:</strong> Pastikan kualitas pelayanan dan perbaikan selalu konsisten, tidak peduli siapa pelanggan atau jenis motornya.</li>
+                    <li><strong>Keramahan dan Kesabaran:</strong> Berhadapan dengan pelanggan yang sedang panik atau frustrasi membutuhkan kesabaran ekstra. Sikap ramah dan membantu akan sangat dihargai.</li>
+                    <li><strong>Manajemen Waktu:</strong> Estimasi waktu pengerjaan yang realistis dan upaya untuk menyelesaikannya tepat waktu menunjukkan profesionalisme.</li>
+                </ul>
+                <p>Pengalaman kerja mekanik motor tidak hanya tentang fixing motor, tapi juga fixing masalah dan membangun hubungan manusiawi. Senyum kepuasan dari pelanggan saat motornya kembali prima adalah imbalan yang tak ternilai.</p>
+            </section>
+
+            <section>
+                <h2>Pembelajaran Berkelanjutan: Adaptasi dengan Inovasi</h2>
+                <p>Dunia otomotif tidak pernah berhenti berinovasi. Setiap model motor baru membawa teknologi baru, sistem baru, dan tantangan baru. Oleh karena itu, pengalaman kerja mekanik motor adalah proses pembelajaran seumur hidup.</p>
+
+                <h3>Mengikuti Perkembangan Teknologi</h3>
+                <ul>
+                    <li><strong>Motor Injeksi ke Listrik:</strong> Dari era karburator, kita beralih ke injeksi, dan kini mulai memasuki era motor listrik. Setiap transisi ini memerlukan pemahaman fundamental yang berbeda. Mekanik harus belajar tentang baterai, motor listrik, sistem manajemen baterai (BMS), dan pengontrol daya.</li>
+                    <li><strong>Sistem Pengereman Canggih:</strong> ABS (Anti-lock Braking System) dan CBS (Combi Brake System) kini semakin umum. Mekanik perlu memahami cara kerja, diagnosa, dan perbaikan sistem ini.</li>
+                    <li><strong>Elektronik dan Sensor:</strong> Jumlah sensor dan modul elektronik pada motor terus bertambah. Memahami fungsi masing-masing, cara kerjanya, dan bagaimana mendiagnosanya adalah kunci.</li>
+                    <li><strong>Material Baru:</strong> Penggunaan material ringan dan kuat pada rangka atau komponen mesin juga memerlukan teknik perbaikan dan alat khusus.</li>
+                </ul>
+
+                <h3>Metode Pembelajaran</h3>
+                <ul>
+                    <li><strong>Pelatihan dan Sertifikasi:</strong> Mengikuti pelatihan yang diselenggarakan oleh pabrikan motor atau lembaga pendidikan adalah cara terbaik untuk mendapatkan pengetahuan dan sertifikasi terbaru.</li>
+                    <li><strong>Membaca Manual Servis:</strong> Setiap motor memiliki manual servis yang berisi informasi detail tentang komponen, prosedur perbaikan, dan spesifikasi. Ini adalah "kitab suci" mekanik.</li>
+                    <li><strong>Berbagi Pengetahuan:</strong> Berdiskusi dengan sesama mekanik, baik di bengkel sendiri maupun di komunitas online, adalah sumber pembelajaran yang sangat efektif.</li>
+                    <li><strong>Eksperimen (dengan Hati-hati):</strong> Terkadang, solusi inovatif muncul dari percobaan yang hati-hati dan sistematis.</li>
+                    <li><strong>Video Tutorial dan Sumber Online:</strong> YouTube, forum otomotif, dan blog teknis adalah sumber informasi yang kaya.</li>
+                </ul>
+                <p>Rasa haus akan pengetahuan adalah karakteristik penting dari seorang mekanik yang hebat. Dunia permesinan adalah samudra luas yang tak pernah habis dijelajahi, dan setiap penemuan baru adalah sebuah petualangan.</p>
+
+                <div class="svg-container">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" alt="Ilustrasi buku terbuka melambangkan pembelajaran">
+                        <path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5-1.17 0-2.39.15-3.5.5C2.69 5.37 2 6.57 2 8v12c0 1.41.69 2.63 2 3h16c1.31-.37 2-1.59 2-3V8c0-1.43-.69-2.63-2-3zm-14 7H4V8c0-.62.39-1.32 1-1.63.81-.35 1.93-.52 3-.52 1.95 0 4.05.4 5.5 1.5v3.1c-1.18-.75-2.91-1.15-4.5-1.15-1.74 0-3.41.4-4.5 1.15zm10 0v-3.1c1.45-1.1 3.55-1.5 5.5-1.5 1.07 0 2.19.17 3 .52.61.31 1 .99 1 1.63v4h-2zm-3-2c1.33 0 2.67.86 3.5 2h-7c.83-1.14 2.17-2 3.5-2z"/>
+                    </svg>
+                </div>
+            </section>
+
+            <section>
+                <h2>Suka Duka Profesi Mekanik Motor</h2>
+                <p>Seperti pekerjaan lainnya, pengalaman kerja mekanik motor memiliki sisi terang dan gelapnya sendiri. Ada kepuasan mendalam yang sulit diungkapkan, tetapi juga tantangan yang menguras tenaga dan pikiran.</p>
+
+                <h3>Suka Cita Menjadi Mekanik</h3>
+                <ul>
+                    <li><strong>Kepuasan Memecahkan Masalah:</strong> Momen ketika motor yang tadinya mati total atau bermasalah parah, kini kembali hidup dan berfungsi normal, adalah kepuasan terbesar. Rasanya seperti seorang dokter yang berhasil menyembuhkan pasiennya.</li>
+                    <li><strong>Apresiasi Pelanggan:</strong> Ucapan terima kasih tulus dari pelanggan yang merasa terbantu, atau rekomendasi dari mulut ke mulut, adalah energi positif yang sangat berharga.</li>
+                    <li><strong>Belajar Hal Baru Setiap Hari:</strong> Karena setiap motor dan setiap masalah unik, tidak ada hari yang sama. Ini membuat pekerjaan tetap menarik dan menantang.</li>
+                    <li><strong>Kemampuan Bertahan Hidup:</strong> Dengan keahlian di tangan, seorang mekanik motor selalu memiliki bekal untuk mencari nafkah, bahkan bisa membuka usaha sendiri.</li>
+                    <li><strong>Melihat Hasil Karya Sendiri:</strong> Melihat motor yang sudah diperbaiki melaju di jalanan dengan mulus adalah kebanggaan tersendiri.</li>
+                    <li><strong>Bagian dari Komunitas:</strong> Menjadi bagian dari komunitas penggemar motor, saling berbagi informasi dan pengalaman.</li>
+                </ul>
+
+                <h3>Duka dan Tantangan dalam Pekerjaan</h3>
+                <ul>
+                    <li><strong>Pekerjaan Fisik yang Berat:</strong> Mengangkat motor, membongkar mesin berat, terpapar oli dan gemuk, semuanya memerlukan stamina dan kekuatan fisik. Sakit punggung, tangan kotor, dan luka kecil adalah hal biasa.</li>
+                    <li><strong>Tekanan Waktu:</strong> Pelanggan seringkali ingin motornya cepat selesai, terutama jika itu adalah kendaraan operasional mereka. Tekanan ini bisa sangat tinggi.</li>
+                    <li><strong>Mencari Sumber Masalah yang Sulit:</strong> Ada kalanya masalah motor sangat rumit dan tidak terdeteksi dengan mudah, menghabiskan waktu berjam-jam bahkan berhari-hari untuk diagnosa. Ini bisa sangat frustrasi.</li>
+                    <li><strong>Keterbatasan Suku Cadang:</strong> Terkadang suku cadang tertentu sulit ditemukan atau harus inden lama, menunda perbaikan dan membuat pelanggan tidak sabar.</li>
+                    <li><strong>Pelanggan yang Sulit:</strong> Berhadapan dengan pelanggan yang tidak sabar, tidak kooperatif, atau bahkan yang mencoba menipu bisa menguras emosi.</li>
+                    <li><strong>Perkembangan Teknologi yang Cepat:</strong> Harus selalu belajar hal baru agar tidak tertinggal, yang berarti investasi waktu dan biaya untuk pelatihan.</li>
+                    <li><strong>Risiko Kecelakaan Kerja:</strong> Penggunaan alat tajam, panas, dan listrik selalu membawa risiko cedera.</li>
+                </ul>
+                <p>Meski penuh tantangan, kebanyakan mekanik akan mengatakan bahwa suka citanya jauh melebihi dukanya. Ada kepuasan batin yang mendalam ketika berhasil mengembalikan "nyawa" sebuah motor, menjadikannya kembali alat transportasi yang dapat diandalkan bagi pemiliknya.</p>
+            </section>
+
+            <section>
+                <h2>Etika Profesi dan Tanggung Jawab Sosial</h2>
+                <p>Profesi mekanik motor tidak hanya tentang memperbaiki mesin, tetapi juga tentang menjunjung tinggi etika dan memiliki tanggung jawab sosial yang besar terhadap keselamatan pengendara dan lingkungan.</p>
+
+                <h3>Etika Profesi Seorang Mekanik</h3>
+                <ul>
+                    <li><strong>Integritas dan Kejujuran:</strong> Ini adalah fondasi utama. Tidak menipu pelanggan, tidak memanipulasi masalah, dan tidak mengganti komponen yang masih layak pakai. Integritas membangun reputasi jangka panjang.</li>
+                    <li><strong>Profesionalisme:</strong> Menjaga penampilan bengkel yang rapi dan bersih (sebisa mungkin), mengenakan pakaian kerja yang layak, dan berbicara sopan kepada pelanggan.</li>
+                    <li><strong>Kerja Tim:</strong> Di bengkel yang lebih besar, kerja tim sangat penting. Saling membantu, berbagi pengetahuan, dan menjaga suasana kerja yang positif.</li>
+                    <li><strong>Tanggung Jawab:</strong> Bertanggung jawab penuh atas setiap pekerjaan yang dilakukan, termasuk memberikan garansi jika memungkinkan dan siap memperbaiki kesalahan jika terjadi.</li>
+                    <li><strong>Rasa Ingin Tahu:</strong> Selalu ingin tahu bagaimana cara kerja suatu komponen dan kenapa terjadi kerusakan, ini mendorong pada diagnosa yang lebih akurat.</li>
+                    <li><strong>Rasa Hormat:</strong> Menghormati motor pelanggan seolah motor sendiri, menjaganya agar tidak lecet atau kotor selama pengerjaan.</li>
+                </ul>
+
+                <h3>Tanggung Jawab Sosial Mekanik</h3>
+                <ul>
+                    <li><strong>Keselamatan Berkendara:</strong> Setiap perbaikan yang dilakukan secara cermat berkontribusi langsung pada keselamatan pengendara di jalan. Rem yang pakem, lampu yang menyala, ban yang tidak botak—semuanya adalah hasil kerja mekanik yang bertanggung jawab.</li>
+                    <li><strong>Aspek Lingkungan:</strong> Memastikan motor memiliki emisi gas buang yang rendah melalui penyetelan yang benar. Mengelola limbah oli bekas dan suku cadang bekas dengan benar agar tidak mencemari lingkungan.</li>
+                    <li><strong>Edukasi Pengendara:</strong> Mengedukasi pelanggan tentang pentingnya perawatan berkala, cara berkendara yang aman, dan dampak perilaku tertentu terhadap kesehatan motor. Ini adalah investasi jangka panjang untuk keselamatan semua.</li>
+                    <li><strong>Mencegah Kecelakaan:</strong> Dengan melakukan pemeriksaan menyeluruh, mekanik dapat mendeteksi potensi masalah yang bisa menyebabkan kecelakaan sebelum hal itu terjadi.</li>
+                    <li><strong>Pemberdayaan Masyarakat:</strong> Memberikan kesempatan kerja atau pelatihan bagi generasi muda yang tertarik dengan dunia mekanik, membantu mereka mengembangkan keterampilan.</li>
+                </ul>
+                <p>Seorang mekanik yang beretika dan bertanggung jawab adalah aset berharga bagi masyarakat. Mereka bukan hanya tukang reparasi, tetapi juga penjaga keselamatan dan keberlanjutan. Pengalaman kerja mekanik motor mengajarkan nilai-nilai ini secara langsung di lapangan.</p>
+            </section>
+
+            <section>
+                <h2>Masa Depan Profesi Mekanik Motor</h2>
+                <p>Perubahan adalah konstan, dan profesi mekanik motor tidak terkecuali. Dengan semakin berkembangnya teknologi, terutama ke arah elektrifikasi, masa depan profesi ini akan terus bertransformasi.</p>
+
+                <h3>Tren dan Pergeseran</h3>
+                <ul>
+                    <li><strong>Dominasi Motor Listrik:</strong> Peralihan dari mesin pembakaran internal (ICE) ke motor listrik akan menjadi perubahan terbesar. Mekanik masa depan harus menguasai sistem baterai tegangan tinggi, motor listrik, kontroler, dan sistem pengisian daya. Diagnosa akan lebih banyak berbasis software dan elektronik.</li>
+                    <li><strong>Otomatisasi dan Konektivitas:</strong> Fitur-fitur seperti keyless ignition, konektivitas smartphone, dan sensor canggih akan semakin umum. Mekanik perlu memahami integrasi sistem-sistem ini.</li>
+                    <li><strong>Peningkatan Kebutuhan Data:</strong> Analisis data dari sensor dan ECU akan semakin penting untuk diagnosa presisi dan perawatan prediktif.</li>
+                    <li><strong>Modifikasi dan Kustomisasi:</strong> Tren personalisasi motor tidak akan hilang. Mekanik yang memiliki keterampilan modifikasi dan kustomisasi akan tetap diminati.</li>
+                    <li><strong>Fokus pada Efisiensi dan Lingkungan:</strong> Tuntutan untuk motor yang lebih efisien dan ramah lingkungan akan mendorong mekanik untuk selalu mencari cara perbaikan dan penyetelan yang optimal.</li>
+                </ul>
+
+                <h3>Keterampilan yang Dibutuhkan di Masa Depan</h3>
+                <ul>
+                    <li><strong>Keahlian Elektronik dan Software:</strong> Ini akan menjadi lebih penting daripada keahlian mekanis murni. Pemahaman tentang sirkuit, diagnostik komputer, dan pembaruan software.</li>
+                    <li><strong>Pemahaman Sistem Tegangan Tinggi:</strong> Untuk motor listrik, penanganan baterai dan komponen bertegangan tinggi dengan aman adalah mutlak.</li>
+                    <li><strong>Kemampuan Analisis Data:</strong> Membaca dan menginterpretasikan data diagnostik dari scan tool untuk menemukan akar masalah.</li>
+                    <li><strong>Berpikir Kritis dan Pemecahan Masalah:</strong> Meskipun teknologi berkembang, kemampuan untuk berpikir logis dan kreatif dalam memecahkan masalah akan selalu relevan.</li>
+                    <li><strong>Keterampilan Adaptasi:</strong> Kemampuan untuk belajar cepat dan beradaptasi dengan teknologi baru adalah kunci untuk bertahan dan berkembang.</li>
+                </ul>
+                <p>Pengalaman kerja mekanik motor di masa depan mungkin tidak akan lagi berbau oli dan bensin sebanyak sekarang, melainkan akan lebih banyak berhadapan dengan laptop dan multimeter. Namun, semangat untuk membuat sebuah kendaraan berfungsi optimal akan tetap sama.</p>
+            </section>
+
+            <section>
+                <h2>Kesimpulan: Sebuah Profesi Penuh Gairah dan Dedikasi</h2>
+                <p>Pengalaman kerja mekanik motor adalah sebuah perjalanan panjang yang melibatkan sentuhan oli, keringat, ketekunan, dan gairah yang tak pernah padam. Dari hari-hari pertama yang penuh kebingungan hingga menjadi seorang ahli yang dipercaya, setiap langkah diisi dengan pembelajaran, tantangan, dan kepuasan.</p>
+
+                <p>Profesi ini mengajarkan tentang kesabaran dalam menghadapi masalah yang rumit, ketelitian dalam setiap detail, dan pentingnya integritas dalam setiap interaksi dengan pelanggan. Ia adalah jembatan antara manusia dan mesin, memastikan bahwa setiap perjalanan dapat dilalui dengan aman dan nyaman. Mekanik adalah pahlawan tanpa tanda jasa di balik setiap deru mesin yang mulus, setiap lampu yang menyala, dan setiap pengereman yang pakem.</p>
+
+                <p>Meskipun dunia otomotif terus bergerak maju dengan inovasi dan teknologi baru, inti dari pekerjaan seorang mekanik tetap sama: sebuah dedikasi untuk memahami, memperbaiki, dan menjaga setiap roda dua agar tetap berfungsi dengan baik. Ini bukan hanya tentang pekerjaan, melainkan tentang cinta terhadap mesin, seni memecahkan masalah, dan komitmen untuk melayani masyarakat. Pengalaman kerja mekanik motor adalah warisan keterampilan, pengetahuan, dan semangat yang akan terus hidup dan berevolusi bersama waktu.</p>
+
+                <div class="svg-container">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" alt="Ilustrasi hati dengan kunci pas di tengah, melambangkan gairah mekanik">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35zM12 6.8c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5zM15 13h-2v2h-2v-2H9v-2h2V9h2v2h2v2z"/>
+                    </svg>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; Artikel ini dibuat untuk berbagi inspirasi dan pengetahuan tentang dunia mekanik motor.</p>
+        </footer>
+    </div>
+<div class='related-posts'><h3>Related Posts</h3><ul><li><a href="/pengalaman-belajar-pada-pembelajaran-mendalam">Pengalaman Belajar Pada Pembelajaran Mendalam</a></li>
+<li><a href="/pengalaman-menyenangkan-artinya">Pengalaman Menyenangkan Artinya</a></li>
+<li><a href="/pengalaman-kerja-itu-apa">Pengalaman Kerja Itu Apa</a></li>
+<li><a href="/pengalaman-kerja-sebagai-pramuniaga">Pengalaman Kerja Sebagai Pramuniaga</a></li>
+<li><a href="/pengalaman-kerja-sebagai-administrasi">Pengalaman Kerja Sebagai Administrasi</a></li>
+<li><a href="/pengalaman-zikir-ya-wahhab">Pengalaman Zikir Ya Wahhab</a></li>
+<li><a href="/pengalaman-kerja-pt">Pengalaman Kerja Pt</a></li>
+<li><a href="/pengalaman-kerja-pos-assurance-consultant">Pengalaman Kerja Pos Assurance Consultant</a></li>
+<li><a href="/pengalaman-jatuh-dari-sepeda-motor">Pengalaman Jatuh Dari Sepeda Motor</a></li>
+<li><a href="/pengalaman-belajar-yang-paling-menyenangkan">Pengalaman Belajar Yang Paling Menyenangkan</a></li></ul></div>
+<script src="/ik.js"></script>
+</body>
+</html>

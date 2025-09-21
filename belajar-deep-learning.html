@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Lengkap Belajar Deep Learning dari Awal</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <meta name="description" content="Pelajari Deep Learning secara mendalam, dari konsep dasar hingga arsitektur modern dan aplikasinya. Cocok untuk pemula hingga menengah.">
+    <meta name="keywords" content="belajar deep learning, deep learning, machine learning, ai, kecerdasan buatan, neural network, cnn, rnn, transformer, tensorflow, pytorch, keras, panduan deep learning">
+    <style>
+        /* Desain dasar untuk body */
+        body {
+            font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #F8F8F8; /* Warna latar sejuk cerah */
+            color: #333; /* Warna teks gelap */
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* Container utama untuk konten */
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #FFFFFF;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08); /* Bayangan lembut */
+            box-sizing: border-box; /* Memastikan padding tidak menambah lebar */
+        }
+
+        /* Headings */
+        h1, h2, h3, h4 {
+            color: #2C3E50; /* Warna judul yang tenang */
+            margin-top: 1.5em;
+            margin-bottom: 0.8em;
+            line-height: 1.2;
+        }
+
+        h1 {
+            font-size: 2.8em;
+            text-align: center;
+            color: #007bff; /* Warna biru cerah untuk judul utama */
+            margin-bottom: 0.5em;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            font-size: 2.2em;
+            border-bottom: 2px solid #E0E0E0; /* Garis bawah elegan */
+            padding-bottom: 10px;
+            margin-top: 2.5em;
+            color: #34495E;
+        }
+
+        h3 {
+            font-size: 1.8em;
+            color: #3D5A78;
+            margin-top: 2em;
+        }
+
+        h4 {
+            font-size: 1.4em;
+            color: #4F6C8A;
+            margin-top: 1.8em;
+        }
+
+        /* Paragraf */
+        p {
+            margin-bottom: 1em;
+            text-align: justify;
+        }
+
+        /* List items */
+        ul, ol {
+            margin-bottom: 1em;
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 0.6em;
+        }
+
+        /* Link styling */
+        a {
+            color: #007bff; /* Biru cerah */
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #0056b3; /* Biru lebih gelap saat hover */
+            text-decoration: underline;
+        }
+
+        /* Code snippets */
+        pre {
+            background-color: #F0F4F7;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 0.9em;
+            color: #36454F;
+        }
+
+        code {
+            background-color: #E6EEF3;
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 0.9em;
+            color: #36454F;
+        }
+
+        /* Gambar SVG */
+        figure {
+            margin: 2em 0;
+            text-align: center;
+        }
+
+        figure img, figure svg {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        figcaption {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        /* Strong emphasis */
+        strong {
+            color: #007bff; /* Warna yang sama dengan link untuk penekanan */
+            font-weight: 600;
+        }
+
+        /* Blockquote for emphasis */
+        blockquote {
+            background-color: #E6F3FF; /* Latar belakang biru muda */
+            border-left: 5px solid #007bff; /* Garis biru cerah */
+            margin: 1.5em 0;
+            padding: 1em 1.5em;
+            border-radius: 5px;
+            color: #3A4A5A;
+            font-style: italic;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            main {
+                margin: 20px auto;
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2.2em;
+            }
+
+            h2 {
+                font-size: 1.8em;
+            }
+
+            h3 {
+                font-size: 1.5em;
+            }
+
+            h4 {
+                font-size: 1.2em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            main {
+                margin: 10px auto;
+                padding: 15px;
+                border-radius: 0; /* Tanpa border-radius untuk layar sangat kecil */
+            }
+
+            h1 {
+                font-size: 1.8em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            h3 {
+                font-size: 1.3em;
+            }
+
+            h4 {
+                font-size: 1.1em;
+            }
+
+            p {
+                font-size: 0.95em;
+            }
+
+            ul, ol {
+                padding-left: 20px;
+            }
+        }
+    </style>
+    <!-- Untuk font Inter dari Google Fonts, bisa ditambahkan jika ingin, tapi sistem font default sudah cukup baik -->
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"> -->
+</head>
+<body>
+    <main>
+        <h1>Panduan Lengkap Belajar Deep Learning dari Awal</h1>
+
+        <p>Di era digital yang serba cepat ini, teknologi Kecerdasan Buatan (AI) telah menjadi topik yang tak henti-hentinya dibicarakan. Di antara berbagai cabang AI, <strong>Deep Learning (Pembelajaran Mendalam)</strong> menonjol sebagai kekuatan pendorong di balik inovasi-inovasi paling revolusioner. Dari mobil otonom, asisten suara cerdas, pengenalan wajah, hingga sistem rekomendasi yang akurat, Deep Learning telah mengubah cara kita berinteraksi dengan teknologi dan dunia di sekitar kita.</p>
+
+        <p>Artikel ini dirancang sebagai panduan komprehensif untuk siapa saja yang tertarik untuk memahami dan memulai perjalanan belajar Deep Learning. Kami akan menyelami konsep-konsep fundamental, menelusuri arsitektur jaringan saraf yang paling populer, membahas alat dan kerangka kerja yang umum digunakan, serta menjelajahi berbagai aplikasi menarik dan tantangan etika yang menyertainya. Baik Anda seorang pemula yang penasaran, seorang pengembang yang ingin memperluas keahlian, atau seorang peneliti yang mencari referensi terstruktur, artikel ini akan menjadi titik awal yang solid bagi Anda.</p>
+
+        <p>Pembahasan akan dimulai dengan pengenalan mengenai apa itu Deep Learning, perbedaannya dengan Machine Learning dan AI secara umum, serta sejarah singkat perkembangannya. Kemudian, kita akan masuk ke inti materi, membahas bagaimana jaringan saraf bekerja, fungsi aktivasi, optimisasi, dan bagaimana data dipersiapkan untuk model Deep Learning. Selanjutnya, kita akan mengulas secara detail arsitektur-arsitektur kunci seperti Convolutional Neural Networks (CNN) untuk penglihatan komputer, Recurrent Neural Networks (RNN) untuk data sekuensial, dan Transformasi untuk Natural Language Processing (NLP) modern, serta banyak lagi.</p>
+
+        <p>Tidak hanya teori, kami juga akan memberikan wawasan praktis tentang bagaimana Anda dapat memulai perjalanan Deep Learning Anda sendiri, mulai dari persyaratan dasar, sumber belajar yang direkomendasikan, hingga langkah-langkah untuk membangun proyek pertama Anda. Mari kita mulai petualangan kita ke dalam dunia Deep Learning yang menakjubkan ini!</p>
+
+        <figure>
+            <svg width="600" height="300" viewBox="0 0 600 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="600" height="300" fill="#E6F3FF"/>
+                <!-- Input Layer -->
+                <circle cx="100" cy="80" r="20" fill="#007bff"/>
+                <circle cx="100" cy="150" r="20" fill="#007bff"/>
+                <circle cx="100" cy="220" r="20" fill="#007bff"/>
+                <text x="100" y="270" text-anchor="middle" font-size="20" fill="#2C3E50" font-weight="bold">Input</text>
+
+                <!-- Hidden Layer 1 -->
+                <circle cx="300" cy="60" r="20" fill="#28a745"/>
+                <circle cx="300" cy="130" r="20" fill="#28a745"/>
+                <circle cx="300" cy="200" r="20" fill="#28a745"/>
+                <circle cx="300" cy="270" r="20" fill="#28a745"/>
+                <text x="300" y="30" text-anchor="middle" font-size="20" fill="#2C3E50" font-weight="bold">Hidden</text>
+
+                <!-- Output Layer -->
+                <circle cx="500" cy="120" r="20" fill="#ffc107"/>
+                <circle cx="500" cy="190" r="20" fill="#ffc107"/>
+                <text x="500" y="240" text-anchor="middle" font-size="20" fill="#2C3E50" font-weight="bold">Output</text>
+
+                <!-- Connections -->
+                <!-- Input to Hidden 1 -->
+                <line x1="120" y1="80" x2="280" y2="60" stroke="#888" stroke-width="2"/>
+                <line x1="120" y1="80" x2="280" y2="130" stroke="#888" stroke-width="2"/>
+                <line x1="120" y1="80" x2="280" y2="200" stroke="#888" stroke-width="2"/>
+                <line x1="120" y1="80" x2="280" y2="270" stroke="#888" stroke-width="2"/>
+
+                <line x1="120" y1="150" x2="280" y2="60" stroke="#888" stroke-width="2"/>
+                <line x1="120" y1="150" x2="280" y2="130" stroke="#888" stroke-width="2"/>
+                <line x1="120" y1="150" x2="280" y2="200" stroke="#888" stroke-width="2"/>
+                <line x1="120" y1="150" x2="280" y2="270" stroke="#888" stroke-width="2"/>
+
+                <line x1="120" y1="220" x2="280" y2="60" stroke="#888" stroke-width="2"/>
+                <line x1="120" y1="220" x2="280" y2="130" stroke="#888" stroke-width="2"/>
+                <line x1="120" y1="220" x2="280" y2="200" stroke="#888" stroke-width="2"/>
+                <line x1="120" y1="220" x2="280" y2="270" stroke="#888" stroke-width="2"/>
+
+                <!-- Hidden 1 to Output -->
+                <line x1="320" y1="60" x2="480" y2="120" stroke="#888" stroke-width="2"/>
+                <line x1="320" y1="60" x2="480" y2="190" stroke="#888" stroke-width="2"/>
+
+                <line x1="320" y1="130" x2="480" y2="120" stroke="#888" stroke-width="2"/>
+                <line x1="320" y1="130" x2="480" y2="190" stroke="#888" stroke-width="2"/>
+
+                <line x1="320" y1="200" x2="480" y2="120" stroke="#888" stroke-width="2"/>
+                <line x1="320" y1="200" x2="480" y2="190" stroke="#888" stroke-width="2"/>
+
+                <line x1="320" y1="270" x2="480" y2="120" stroke="#888" stroke-width="2"/>
+                <line x1="320" y1="270" x2="480" y2="190" stroke="#888" stroke-width="2"/>
+            </svg>
+            <figcaption>Representasi Sederhana Jaringan Saraf Tiruan dengan lapisan input, tersembunyi, dan output.</figcaption>
+        </figure>
+
+
+        <h2>1. Apa itu Deep Learning? Memahami Konteksnya</h2>
+
+        <p>Sebelum kita menyelam lebih dalam, mari kita pahami di mana posisi Deep Learning dalam lanskap Kecerdasan Buatan (AI) yang lebih luas. AI adalah bidang luas yang bertujuan untuk membuat mesin berpikir dan bertindak seperti manusia. Di bawah payung AI, terdapat <strong>Machine Learning (ML)</strong>, sebuah pendekatan di mana mesin belajar dari data tanpa diprogram secara eksplisit. Dan di dalam Machine Learning, Deep Learning adalah sub-bidang yang menggunakan arsitektur jaringan saraf tiruan (<em>Artificial Neural Networks</em>) dengan banyak lapisan (<em>deep layers</em>) untuk melakukan pembelajaran.</p>
+
+        <h3>1.1. AI, Machine Learning, dan Deep Learning: Apa Bedanya?</h3>
+
+        <ul>
+            <li>
+                <strong>Kecerdasan Buatan (Artificial Intelligence - AI):</strong> Ini adalah bidang yang paling luas. Tujuannya adalah untuk membuat mesin memiliki kecerdasan yang sama dengan manusia, atau bahkan melebihi. Contohnya termasuk sistem pakar, perencanaan, pengenalan suara, dan visual.
+            </li>
+            <li>
+                <strong>Pembelajaran Mesin (Machine Learning - ML):</strong> Sub-bidang AI di mana komputer belajar dari data. Alih-alih diprogram untuk setiap kemungkinan skenario, algoritma ML dapat mengidentifikasi pola dan membuat keputusan atau prediksi berdasarkan data yang mereka "latih". Contoh algoritma ML meliputi regresi linier, pohon keputusan, dan Support Vector Machine (SVM).
+            </li>
+            <li>
+                <strong>Pembelajaran Mendalam (Deep Learning - DL):</strong> Sub-bidang ML yang terinspirasi oleh struktur dan fungsi otak manusia. Ini menggunakan jaringan saraf tiruan dengan banyak lapisan tersembunyi (sehingga disebut "deep") untuk belajar representasi data secara hierarkis. Keunggulan utamanya adalah kemampuannya untuk secara otomatis belajar fitur-fitur yang relevan dari data mentah, tanpa perlu rekayasa fitur manual yang ekstensif seperti pada ML tradisional.
+            </li>
+        </ul>
+
+        <p>Analogi yang sering digunakan adalah: semua Deep Learning adalah Machine Learning, tetapi tidak semua Machine Learning adalah Deep Learning. Dan semua Machine Learning adalah AI, tetapi tidak semua AI adalah Machine Learning.</p>
+
+        <h3>1.2. Mengapa Deep Learning Begitu Kuat?</h3>
+
+        <p>Kekuatan utama Deep Learning terletak pada kemampuannya untuk secara otomatis mengekstrak fitur-fitur kompleks dari data. Pada Machine Learning tradisional, seorang ahli domain seringkali harus secara manual membuat "fitur" (karakteristik yang dapat diukur) dari data mentah agar algoritma dapat belajar. Proses ini disebut <strong>rekayasa fitur (feature engineering)</strong> dan seringkali memakan waktu dan membutuhkan keahlian domain yang tinggi.</p>
+
+        <p>Deep Learning, terutama dengan arsitektur multi-lapisannya, dapat belajar representasi data pada berbagai tingkat abstraksi. Lapisan awal mungkin belajar fitur sederhana seperti tepi dan tekstur pada gambar, sedangkan lapisan yang lebih dalam menggabungkan fitur-fitur ini untuk mengenali objek yang lebih kompleks. Kemampuan inilah yang memungkinkan Deep Learning mencapai kinerja yang luar biasa dalam tugas-tugas seperti pengenalan gambar, pemrosesan bahasa alami, dan banyak lagi, seringkali melampaui metode ML tradisional.</p>
+
+        <h3>1.3. Sejarah Singkat Deep Learning</h3>
+
+        <p>Meskipun Deep Learning baru populer dalam dekade terakhir, akarnya dapat ditelusuri kembali ke tahun 1940-an dengan model perceptron sederhana. Berikut adalah beberapa tonggak penting:</p>
+        <ul>
+            <li>
+                <strong>1943:</strong> Warren McCulloch dan Walter Pitts memperkenalkan model komputasi jaringan saraf.
+            </li>
+            <li>
+                <strong>1958:</strong> Frank Rosenblatt mengembangkan Perceptron, sebuah algoritma jaringan saraf satu lapis yang dapat belajar. Namun, keterbatasannya (tidak dapat memecahkan masalah non-linear seperti XOR) segera ditemukan.
+            </li>
+            <li>
+                <strong>1980-an:</strong> Konsep <strong>backpropagation</strong>, algoritma kunci untuk melatih jaringan saraf multi-lapisan, diperkenalkan dan dihidupkan kembali oleh David Rumelhart, Geoffrey Hinton, dan Ronald Williams. Ini memungkinkan pelatihan model yang lebih kompleks, tetapi masalah komputasi dan ketersediaan data masih menjadi kendala.
+            </li>
+            <li>
+                <strong>2006-2012:</strong> Periode "kebangkitan" Deep Learning. Geoffrey Hinton dan rekan-rekannya menunjukkan bahwa jaringan saraf yang dalam dapat dilatih secara efektif menggunakan metode seperti <em>pre-training</em> dan fungsi aktivasi baru (ReLU). Kemajuan dalam daya komputasi (GPU) dan ketersediaan dataset besar (ImageNet) memungkinkan model Deep Learning untuk mengungguli metode tradisional dalam kompetisi bergengsi seperti ImageNet Large Scale Visual Recognition Challenge (ILSVRC). AlexNet, yang dikembangkan oleh Alex Krizhevsky, Ilya Sutskever, dan Geoffrey Hinton, memenangkan ILSVRC secara telak, menandai dimulainya era modern Deep Learning.
+            </li>
+            <li>
+                <strong>Sekarang:</strong> Deep Learning terus berkembang pesat, dengan munculnya arsitektur baru (Transformers, GANs), peningkatan efisiensi pelatihan, dan penerapannya di berbagai industri.
+            </li>
+        </ul>
+
+        <h2>2. Konsep Dasar Jaringan Saraf Tiruan (Artificial Neural Networks - ANN)</h2>
+
+        <p>Inti dari Deep Learning adalah Jaringan Saraf Tiruan (ANN), atau sering disebut sebagai <strong>Neural Networks (NN)</strong>. Terinspirasi oleh struktur otak biologis, NN terdiri dari node-node yang saling terhubung, atau "neuron" tiruan, yang tersusun dalam lapisan-lapisan.</p>
+
+        <h3>2.1. Neuron: Blok Bangunan Dasar</h3>
+
+        <p>Sebuah neuron tiruan adalah unit komputasi dasar. Ia menerima satu atau lebih input, memprosesnya, dan menghasilkan sebuah output. Prosesnya dapat diringkas sebagai berikut:</p>
+        <ol>
+            <li>
+                <strong>Input:</strong> Neuron menerima input dari neuron lain atau dari data mentah. Setiap input memiliki bobot (<em>weight</em>) yang terkait dengannya, yang menunjukkan kekuatan hubungan tersebut.
+            </li>
+            <li>
+                <strong>Jumlah Tertimbang (Weighted Sum):</strong> Input dikalikan dengan bobotnya masing-masing, dan hasilnya dijumlahkan. Sebuah bias (<em>bias</em>) juga ditambahkan ke jumlah ini.
+                <code>Z = (w1*x1 + w2*x2 + ... + wn*xn) + b</code>
+            </li>
+            <li>
+                <strong>Fungsi Aktivasi (Activation Function):</strong> Jumlah tertimbang ini kemudian dilewatkan melalui fungsi aktivasi non-linear. Fungsi aktivasi menentukan apakah neuron "terpicu" atau tidak, dan seberapa kuat pemicuannya. Ini adalah komponen krusial yang memungkinkan jaringan mempelajari hubungan non-linear yang kompleks.
+            </li>
+            <li>
+                <strong>Output:</strong> Hasil dari fungsi aktivasi menjadi output neuron, yang kemudian dapat menjadi input bagi neuron di lapisan berikutnya.
+            </li>
+        </ol>
+
+        <h3>2.2. Lapisan-Lapisan dalam Jaringan Saraf</h3>
+
+        <p>Jaringan saraf umumnya tersusun dari tiga jenis lapisan:</p>
+        <ul>
+            <li>
+                <strong>Lapisan Input (Input Layer):</strong> Menerima data mentah sebagai input ke jaringan. Jumlah neuron di lapisan ini sesuai dengan jumlah fitur dalam data input Anda.
+            </li>
+            <li>
+                <strong>Lapisan Tersembunyi (Hidden Layers):</strong> Lapisan-lapisan antara lapisan input dan output. Di sinilah sebagian besar komputasi dan pembelajaran terjadi. Jaringan saraf "mendalam" memiliki banyak lapisan tersembunyi.
+            </li>
+            <li>
+                <strong>Lapisan Output (Output Layer):</strong> Menghasilkan prediksi atau hasil akhir dari jaringan. Jumlah neuron di lapisan ini tergantung pada jenis masalah yang sedang dipecahkan (misalnya, satu neuron untuk regresi biner, beberapa neuron untuk klasifikasi multi-kelas).
+            </li>
+        </ul>
+
+        <figure>
+            <svg width="600" height="300" viewBox="0 0 600 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="600" height="300" fill="#E6F3FF"/>
+                <!-- Input x1, x2, x3 -->
+                <circle cx="100" cy="100" r="15" fill="#007bff"/>
+                <text x="100" y="105" text-anchor="middle" font-size="18" fill="white">x1</text>
+                <circle cx="100" cy="150" r="15" fill="#007bff"/>
+                <text x="100" y="155" text-anchor="middle" font-size="18" fill="white">x2</text>
+                <circle cx="100" cy="200" r="15" fill="#007bff"/>
+                <text x="100" y="205" text-anchor="middle" font-size="18" fill="white">x3</text>
+                <text x="100" y="50" text-anchor="middle" font-size="18" fill="#2C3E50">Input</text>
+
+                <!-- Weights w11, w21, w31 -->
+                <line x1="115" y1="100" x2="265" y2="150" stroke="#888" stroke-width="2"/>
+                <text x="190" y="130" font-size="14" fill="#666">w11</text>
+                <line x1="115" y1="150" x2="265" y2="150" stroke="#888" stroke-width="2"/>
+                <text x="190" y="160" font-size="14" fill="#666">w21</text>
+                <line x1="115" y1="200" x2="265" y2="150" stroke="#888" stroke-width="2"/>
+                <text x="190" y="180" font-size="14" fill="#666">w31</text>
+
+                <!-- Neuron (sum and activation) -->
+                <rect x="270" y="125" width="60" height="50" rx="10" fill="#28a745"/>
+                <text x="300" y="155" text-anchor="middle" font-size="18" fill="white">Σ</text>
+                <line x1="330" y1="150" x2="380" y2="150" stroke="#888" stroke-width="2"/>
+                <rect x="380" y="125" width="60" height="50" rx="10" fill="#2196F3"/>
+                <text x="410" y="155" text-anchor="middle" font-size="18" fill="white">f</text>
+                <text x="350" y="110" text-anchor="middle" font-size="18" fill="#2C3E50">Neuron</text>
+
+                <!-- Output y -->
+                <circle cx="500" cy="150" r="15" fill="#ffc107"/>
+                <text x="500" y="155" text-anchor="middle" font-size="18" fill="white">y</text>
+                <text x="500" y="110" text-anchor="middle" font-size="18" fill="#2C3E50">Output</text>
+            </svg>
+            <figcaption>Ilustrasi kerja sebuah neuron tiruan: input dikalikan dengan bobot, dijumlahkan, dan dilewatkan fungsi aktivasi untuk menghasilkan output.</figcaption>
+        </figure>
+
+
+        <h3>2.3. Fungsi Aktivasi Populer</h3>
+
+        <p>Fungsi aktivasi adalah komponen non-linear yang sangat penting. Tanpa itu, jaringan saraf hanya akan menjadi serangkaian transformasi linear, tidak peduli berapa banyak lapisan yang dimilikinya, dan tidak akan mampu belajar pola data yang kompleks. Beberapa fungsi aktivasi yang umum adalah:</p>
+        <ul>
+            <li>
+                <strong>Sigmoid:</strong> Mengubah input menjadi nilai antara 0 dan 1. Dulu populer di lapisan output untuk klasifikasi biner, namun memiliki masalah <em>vanishing gradient</em> untuk lapisan tersembunyi.
+            </li>
+            <li>
+                <strong>ReLU (Rectified Linear Unit):</strong> Output 0 jika input negatif, dan input itu sendiri jika positif. Sangat populer karena sederhana, efisien secara komputasi, dan membantu mengatasi masalah <em>vanishing gradient</em>.
+                <code>f(x) = max(0, x)</code>
+            </li>
+            <li>
+                <strong>Leaky ReLU:</strong> Variasi dari ReLU yang memungkinkan sejumlah kecil gradien negatif untuk mencegah "neuron mati".
+            </li>
+            <li>
+                <strong>Tanh (Hyperbolic Tangent):</strong> Mirip dengan Sigmoid, tetapi mengubah input menjadi nilai antara -1 dan 1.
+            </li>
+            <li>
+                <strong>Softmax:</strong> Umumnya digunakan di lapisan output untuk masalah klasifikasi multi-kelas. Mengubah output menjadi distribusi probabilitas, di mana jumlah semua probabilitas adalah 1.
+            </li>
+        </ul>
+
+        <h3>2.4. Proses Pembelajaran: Forward Propagation dan Backpropagation</h3>
+
+        <p>Bagaimana jaringan saraf "belajar"? Ini terjadi melalui dua fase utama yang berulang selama pelatihan:</p>
+        <ol>
+            <li>
+                <strong>Forward Propagation (Propagasi Maju):</strong>
+                <ul>
+                    <li>Data input dilewatkan melalui jaringan dari lapisan input, melalui lapisan tersembunyi, hingga lapisan output.</li>
+                    <li>Setiap neuron melakukan perhitungan jumlah tertimbang dan fungsi aktivasi.</li>
+                    <li>Pada lapisan output, jaringan menghasilkan prediksi.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Menghitung Kerugian (Loss Calculation):</strong>
+                <ul>
+                    <li>Prediksi jaringan dibandingkan dengan label sebenarnya (jawaban yang benar) menggunakan fungsi kerugian (<em>loss function</em>).</li>
+                    <li>Fungsi kerugian mengukur seberapa "salah" prediksi jaringan. Semakin tinggi nilai kerugian, semakin jauh prediksi dari kebenaran.</li>
+                    <li>Contoh fungsi kerugian: <em>Mean Squared Error (MSE)</em> untuk regresi, <em>Cross-Entropy Loss</em> untuk klasifikasi.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Backpropagation (Propagasi Mundur):</strong>
+                <ul>
+                    <li>Ini adalah inti dari pembelajaran. Gradien (turunan) dari fungsi kerugian terhadap bobot dan bias jaringan dihitung.</li>
+                    <li>Secara intuitif, gradien menunjukkan arah dan besaran perubahan yang harus dilakukan pada bobot dan bias untuk mengurangi kerugian.</li>
+                    <li>Perhitungan gradien ini bergerak mundur dari lapisan output menuju lapisan input.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Optimisasi (Optimization):</strong>
+                <ul>
+                    <li>Setelah gradien dihitung melalui backpropagation, sebuah algoritma optimisasi (misalnya, <em>Stochastic Gradient Descent - SGD</em> atau turunannya seperti Adam) digunakan untuk memperbarui bobot dan bias jaringan.</li>
+                    <li>Tujuannya adalah untuk secara bertahap menyesuaikan parameter jaringan sehingga kerugian diminimalkan, dan jaringan membuat prediksi yang lebih akurat.</li>
+                    <li>Langkah penyesuaian ini dikontrol oleh <strong>tingkat pembelajaran (learning rate)</strong>, sebuah <em>hyperparameter</em> yang menentukan seberapa besar perubahan yang dilakukan pada setiap iterasi.</li>
+                </ul>
+            </li>
+        </ol>
+
+        <p>Proses forward propagation, menghitung kerugian, backpropagation, dan optimisasi ini diulang berkali-kali (disebut <strong>epoch</strong>) untuk seluruh dataset atau dalam batch-batch kecil data hingga jaringan mencapai kinerja yang diinginkan.</p>
+
+        <h3>2.5. Overfitting dan Underfitting</h3>
+
+        <p>Dua masalah umum yang dihadapi saat melatih model Deep Learning adalah:</p>
+        <ul>
+            <li>
+                <strong>Overfitting (Terlalu Pas):</strong> Terjadi ketika model belajar terlalu banyak detail dari data pelatihan, termasuk noise. Akibatnya, model berkinerja sangat baik pada data pelatihan tetapi buruk pada data baru yang belum pernah dilihat sebelumnya (data validasi/uji). Ini seperti menghafal jawaban ujian alih-alih memahami materi.
+            </li>
+            <li>
+                <strong>Underfitting (Kurang Pas):</strong> Terjadi ketika model terlalu sederhana untuk menangkap pola dalam data, sehingga berkinerja buruk baik pada data pelatihan maupun data baru. Ini seperti tidak memahami materi sama sekali.</li>
+        </ul>
+
+        <p>Teknik untuk mengatasi overfitting meliputi:</p>
+        <ul>
+            <li>
+                <strong>Regulasi (Regularization):</strong> Menambahkan penalti ke fungsi kerugian untuk bobot besar, mendorong model agar memiliki bobot yang lebih kecil dan menghindari ketergantungan pada fitur tertentu. Contoh: L1 (Lasso) dan L2 (Ridge) regularization.
+            </li>
+            <li>
+                <strong>Dropout:</strong> Selama pelatihan, secara acak "mematikan" (mengatur output menjadi nol) sebagian neuron di lapisan tersembunyi. Ini mencegah neuron menjadi terlalu bergantung pada neuron lain dan memaksa jaringan untuk belajar representasi yang lebih kuat.
+            </li>
+            <li>
+                <strong>Augmentasi Data (Data Augmentation):</strong> Membuat variasi baru dari data pelatihan yang sudah ada (misalnya, memutar, membalik, memotong gambar) untuk meningkatkan ukuran dan keragaman dataset, membuat model lebih tangguh.
+            </li>
+            <li>
+                <strong>Early Stopping:</strong> Menghentikan pelatihan ketika kinerja model pada data validasi mulai memburuk, bahkan jika kinerja pada data pelatihan masih meningkat.</li>
+        </ul>
+
+        <h2>3. Arsitektur Jaringan Saraf Populer</h2>
+
+        <p>Deep Learning menjadi sangat kuat berkat berbagai arsitektur jaringan saraf yang dirancang khusus untuk jenis data dan tugas tertentu.</p>
+
+        <h3>3.1. Convolutional Neural Networks (CNN) - Untuk Penglihatan Komputer</h3>
+
+        <p><strong>CNN</strong> adalah tulang punggung hampir semua aplikasi penglihatan komputer modern. CNN dirancang untuk secara efektif memproses data gambar atau data yang memiliki struktur seperti grid.</p>
+
+        <h4>3.1.1. Bagaimana CNN Bekerja?</h4>
+        <p>CNN menggunakan tiga jenis lapisan utama:</p>
+        <ol>
+            <li>
+                <strong>Lapisan Konvolusi (Convolutional Layer):</strong> Ini adalah inti dari CNN. Sebuah filter (atau kernel) kecil "meluncur" di atas gambar input, melakukan operasi dot product antara bobot filter dan bagian kecil dari gambar. Hasilnya adalah peta fitur (<em>feature map</em>) yang menyoroti fitur-fitur tertentu dalam gambar (misalnya, tepi, tekstur, atau sudut).
+            </li>
+            <li>
+                <strong>Lapisan Pooling (Pooling Layer):</strong> Digunakan untuk mengurangi dimensi spasial (lebar dan tinggi) dari peta fitur, mengurangi jumlah parameter dan komputasi dalam jaringan, dan membantu mengontrol overfitting. Jenis pooling yang umum adalah Max Pooling (mengambil nilai maksimum dari jendela) dan Average Pooling (mengambil rata-rata).
+            </li>
+            <li>
+                <strong>Lapisan Terhubung Penuh (Fully Connected Layer - FC Layer):</strong> Setelah beberapa lapisan konvolusi dan pooling, data gambar "diratakan" (flattened) menjadi vektor satu dimensi dan dilewatkan ke lapisan-lapisan terhubung penuh tradisional. Lapisan-lapisan ini bertanggung jawab untuk melakukan klasifikasi akhir atau tugas prediksi lainnya berdasarkan fitur-fitur tingkat tinggi yang telah diekstraksi oleh lapisan-lapisan sebelumnya.
+            </li>
+        </ol>
+
+        <figure>
+            <svg width="600" height="300" viewBox="0 0 600 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="600" height="300" fill="#E6F3FF"/>
+                <!-- Input Image -->
+                <rect x="50" y="70" width="80" height="80" fill="#ADD8E6" stroke="#007bff" stroke-width="2"/>
+                <text x="90" y="115" text-anchor="middle" font-size="16" fill="#2C3E50">Input</text>
+                <text x="90" y="170" text-anchor="middle" font-size="14" fill="#666">Gambar</text>
+
+                <!-- Convolution Layer -->
+                <rect x="200" y="70" width="80" height="80" fill="#FFD700" stroke="#ffc107" stroke-width="2"/>
+                <text x="240" y="115" text-anchor="middle" font-size="16" fill="#2C3E50">Konvolusi</text>
+                <text x="240" y="170" text-anchor="middle" font-size="14" fill="#666">Filter</text>
+
+                <!-- Arrow 1 -->
+                <path d="M140 110 H180" stroke="#888" stroke-width="2" marker-end="url(#arrowhead)"/>
+                <defs>
+                    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+                        <polygon points="0 0, 10 3.5, 0 7" fill="#888" />
+                    </marker>
+                </defs>
+
+                <!-- Feature Map -->
+                <rect x="350" y="70" width="70" height="70" fill="#90EE90" stroke="#28a745" stroke-width="2"/>
+                <text x="385" y="105" text-anchor="middle" font-size="14" fill="#2C3E50">Feature</text>
+                <text x="385" y="125" text-anchor="middle" font-size="14" fill="#2C3E50">Map</text>
+                <text x="385" y="170" text-anchor="middle" font-size="14" fill="#666">Hasil Konvolusi</text>
+
+                <!-- Arrow 2 -->
+                <path d="M290 110 H330" stroke="#888" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                <!-- Pooling Layer -->
+                <rect x="490" y="80" width="50" height="50" fill="#B0E0E6" stroke="#2196F3" stroke-width="2"/>
+                <text x="515" y="105" text-anchor="middle" font-size="14" fill="#2C3E50">Pooling</text>
+                <text x="515" y="170" text-anchor="middle" font-size="14" fill="#666">Reduksi</text>
+
+                <!-- Arrow 3 -->
+                <path d="M430 110 H470" stroke="#888" stroke-width="2" marker-end="url(#arrowhead)"/>
+            </svg>
+            <figcaption>Alur dasar dalam Convolutional Neural Network (CNN): Input gambar diproses oleh lapisan konvolusi, menghasilkan feature map, yang kemudian direduksi oleh lapisan pooling.</figcaption>
+        </figure>
+
+
+        <h4>3.1.2. Aplikasi CNN:</h4>
+        <ul>
+            <li><strong>Klasifikasi Gambar:</strong> Mengidentifikasi objek atau kategori dalam gambar (misalnya, kucing, anjing, mobil).</li>
+            <li><strong>Deteksi Objek:</strong> Menentukan lokasi dan kelas beberapa objek dalam sebuah gambar (misalnya, mobil dan pejalan kaki dalam citra jalan).</li>
+            <li><strong>Segmentasi Gambar:</strong> Mengelompokkan setiap piksel dalam gambar ke kelas tertentu (misalnya, memisahkan objek dari latar belakang).</li>
+            <li><strong>Pengenalan Wajah:</strong> Mengidentifikasi individu dari gambar wajah.</li>
+        </ul>
+
+        <h3>3.2. Recurrent Neural Networks (RNN) - Untuk Data Sekuensial</h3>
+
+        <p><strong>RNN</strong> dirancang khusus untuk memproses data sekuensial atau data yang memiliki dependensi temporal, seperti teks, suara, dan data deret waktu.</p>
+
+        <h4>3.2.1. Keterbatasan Jaringan FFNN (Feedforward Neural Networks) untuk Sekuens:</h4>
+        <p>Jaringan saraf <em>feedforward</em> standar mengasumsikan bahwa input dan output adalah independen satu sama lain. Namun, dalam data sekuensial, urutan sangat penting (misalnya, makna sebuah kata dalam kalimat bergantung pada kata-kata sebelumnya).</p>
+
+        <h4>3.2.2. Bagaimana RNN Bekerja?</h4>
+        <p>RNN memiliki "loop" yang memungkinkan informasi bertahan (<em>persistance</em>). Ini berarti output dari sebuah langkah waktu (<code>t</code>) juga menjadi input untuk langkah waktu berikutnya (<code>t+1</code>). Ini memberikan RNN semacam "memori" tentang input sebelumnya. Namun, RNN dasar memiliki masalah dengan dependensi jangka panjang (<em>long-term dependencies</em>) karena gradien dapat menghilang atau meledak selama backpropagation melalui banyak langkah waktu.</p>
+
+        <h4>3.2.3. LSTM (Long Short-Term Memory) dan GRU (Gated Recurrent Unit):</h4>
+        <p>Untuk mengatasi masalah dependensi jangka panjang pada RNN dasar, dikembangkan arsitektur yang lebih canggih:</p>
+        <ul>
+            <li>
+                <strong>LSTM:</strong> Memperkenalkan konsep "gerbang" (<em>gates</em>) - gerbang input, gerbang lupa (<em>forget gate</em>), dan gerbang output - yang mengontrol aliran informasi ke dalam dan keluar dari sel memori (<em>cell state</em>). Ini memungkinkan LSTM untuk secara selektif menyimpan atau membuang informasi dalam jangka waktu yang sangat panjang.
+            </li>
+            <li>
+                <strong>GRU:</strong> Adalah varian LSTM yang sedikit lebih sederhana dengan hanya dua gerbang (gerbang update dan gerbang reset). GRU seringkali memberikan kinerja yang mirip dengan LSTM tetapi dengan kompleksitas komputasi yang lebih rendah.
+            </li>
+        </ul>
+
+        <h4>3.2.4. Aplikasi RNN (dan turunannya seperti LSTM/GRU):</h4>
+        <ul>
+            <li><strong>Pemrosesan Bahasa Alami (NLP):</strong>
+                <ul>
+                    <li>Penerjemahan mesin.</li>
+                    <li>Pembuatan teks.</li>
+                    <li>Analisis sentimen.</li>
+                    <li>Pengenalan entitas bernama (NER).</li>
+                </ul>
+            </li>
+            <li><strong>Pengenalan Suara:</strong> Mengubah ucapan menjadi teks.</li>
+            <li><strong>Deret Waktu:</strong> Prediksi harga saham, prakiraan cuaca.</li>
+        </ul>
+
+        <h3>3.3. Transformer - Merevolusi NLP Modern</h3>
+
+        <p><strong>Transformer</strong> adalah arsitektur yang sangat inovatif yang diperkenalkan pada tahun 2017 oleh Google dalam makalah "Attention Is All You Need". Transformer telah sepenuhnya mendominasi bidang NLP dan mulai menunjukkan potensi di bidang lain seperti penglihatan komputer.</p>
+
+        <h4>3.3.1. Keterbatasan RNN dan Motivasi Transformer:</h4>
+        <p>Meskipun LSTM dan GRU mengatasi masalah dependensi jangka panjang pada RNN, mereka masih memiliki keterbatasan fundamental: mereka memproses urutan secara sekuensial. Ini membuat pelatihan menjadi lambat dan sulit untuk diparalelkan. Transformer mengatasi masalah ini dengan sepenuhnya meninggalkan rekurensi dan menggunakan mekanisme yang disebut <strong>Self-Attention</strong>.</p>
+
+        <h4>3.3.2. Mekanisme Self-Attention:</h4>
+        <p>Inti dari Transformer adalah mekanisme <em>Self-Attention</em>. Mekanisme ini memungkinkan model untuk "menimbang" pentingnya kata-kata yang berbeda dalam sebuah kalimat saat memproses setiap kata. Dengan kata lain, ia memungkinkan setiap posisi dalam urutan input untuk melihat posisi lain dalam urutan untuk menghitung representasinya. Ini adalah kebalikannya dari RNN yang hanya melihat ke belakang atau ke depan satu langkah pada satu waktu. Self-Attention memungkinkan dependensi global antara input dan output untuk dipelajari.</p>
+        <p>Transformer juga menggunakan konsep <strong>Positional Encoding</strong> untuk memberikan informasi posisi kata dalam kalimat, karena tanpa rekurensi, model tidak memiliki pemahaman intrinsik tentang urutan.</p>
+
+        <h4>3.3.3. Enkoder dan Dekoder:</h4>
+        <p>Arsitektur Transformer terdiri dari tumpukan (stack) blok Enkoder dan Dekoder. Enkoder memproses input dan menghasilkan representasi kaya konteks. Dekoder kemudian menggunakan representasi ini untuk menghasilkan urutan output.</p>
+
+        <h4>3.3.4. Aplikasi Transformer:</h4>
+        <ul>
+            <li><strong>Model Bahasa Besar (LLMs):</strong> GPT-3, BERT, T5, LLaMA yang membentuk dasar dari banyak aplikasi AI generatif seperti chatbot dan pembuatan konten.</li>
+            <li><strong>Penerjemahan Mesin:</strong> Performa luar biasa dalam menerjemahkan bahasa.</li>
+            <li><strong>Ringkasan Teks:</strong> Meringkas dokumen panjang menjadi inti informasi.</li>
+            <li><strong>Analisis Sentimen:</strong> Memahami nuansa sentimen dalam teks.</li>
+            <li><strong>Visi Komputer:</strong> Vision Transformer (ViT) telah menunjukkan hasil yang menjanjikan dalam tugas-tugas penglihatan.</li>
+        </ul>
+
+        <h3>3.4. Generative Adversarial Networks (GAN) - Untuk Pembuatan Konten</h3>
+
+        <p><strong>GAN</strong> adalah salah satu ide paling menarik dalam Deep Learning. Mereka terdiri dari dua jaringan saraf yang saling bersaing dalam permainan zero-sum.</p>
+
+        <h4>3.4.1. Generator dan Diskriminator:</h4>
+        <ul>
+            <li>
+                <strong>Generator:</strong> Bertugas untuk menghasilkan data baru yang mirip dengan data pelatihan (misalnya, gambar baru yang terlihat realistis). Ia mengambil input noise acak dan mengubahnya menjadi output yang diinginkan.
+            </li>
+            <li>
+                <strong>Diskriminator:</strong> Bertugas untuk membedakan antara data "nyata" (dari dataset pelatihan) dan data "palsu" (yang dihasilkan oleh Generator). Diskriminator adalah model klasifikasi biner.
+            </li>
+        </ul>
+
+        <h4>3.4.2. Proses Pelatihan Adversarial:</h4>
+        <p>Kedua jaringan ini dilatih secara bersamaan:</p>
+        <ul>
+            <li>Generator mencoba menghasilkan data yang cukup realistis sehingga Diskriminator tidak bisa membedakannya dari data nyata.</li>
+            <li>Diskriminator mencoba menjadi semakin baik dalam membedakan data nyata dari data palsu.</li>
+        </ul>
+        <p>Melalui persaingan ini, Generator menjadi semakin baik dalam menghasilkan data yang meyakinkan, dan Diskriminator menjadi semakin baik dalam mendeteksi kepalsuan, hingga mencapai keseimbangan di mana Generator dapat menghasilkan data yang sangat realistis.</p>
+
+        <h4>3.4.3. Aplikasi GAN:</h4>
+        <ul>
+            <li><strong>Pembuatan Gambar:</strong> Menghasilkan wajah manusia yang tidak ada, lanskap, atau objek.</li>
+            <li><strong>Super-resolusi:</strong> Meningkatkan kualitas gambar beresolusi rendah.</li>
+            <li><strong>Transfer Gaya:</strong> Menerapkan gaya artistik dari satu gambar ke gambar lainnya.</li>
+            <li><strong>Augmentasi Data:</strong> Membuat data pelatihan tambahan yang realistis.</li>
+        </ul>
+
+        <h3>3.5. Autoencoder - Untuk Reduksi Dimensi dan Pembelajaran Fitur</h3>
+
+        <p><strong>Autoencoder</strong> adalah jenis jaringan saraf yang dirancang untuk mempelajari representasi data (encoding) secara tidak terawasi (<em>unsupervised</em>).</p>
+
+        <h4>3.5.1. Enkoder dan Dekoder:</h4>
+        <p>Autoencoder terdiri dari dua bagian:</p>
+        <ul>
+            <li>
+                <strong>Enkoder:</strong> Memetakan data input ke representasi berdimensi lebih rendah yang disebut "ruang laten" atau "encoding". Ini mencoba menangkap fitur-fitur paling penting dari data.
+            </li>
+            <li>
+                <strong>Dekoder:</strong> Membangun kembali (merekonstruksi) data input dari representasi ruang laten.</li>
+        </ul>
+
+        <p>Tujuan pelatihan autoencoder adalah untuk meminimalkan perbedaan antara input dan output yang direkonstruksi. Dengan memaksa jaringan untuk merekonstruksi input dari representasi berdimensi lebih rendah, kita memaksa enkoder untuk belajar representasi fitur yang paling penting dan efisien.</p>
+
+        <h4>3.5.2. Aplikasi Autoencoder:</h4>
+        <ul>
+            <li><strong>Reduksi Dimensi:</strong> Mirip dengan PCA, tetapi dapat menangkap hubungan non-linear.</li>
+            <li><strong>Deteksi Anomali:</strong> Jika autoencoder dilatih pada data "normal", maka data anomali akan menghasilkan kesalahan rekonstruksi yang tinggi.</li>
+            <li><strong>Pembelajaran Fitur (Feature Learning):</strong> Encoding dapat digunakan sebagai fitur untuk tugas Machine Learning lainnya.</li>
+            <li><strong>Denoising:</strong> Melatih autoencoder untuk merekonstruksi input yang bersih dari input yang bising.</li>
+        </ul>
+
+        <h2>4. Kerangka Kerja (Frameworks) dan Alat Deep Learning</h2>
+
+        <p>Membangun model Deep Learning dari nol dengan hanya NumPy akan sangat memakan waktu dan rentan kesalahan. Untungnya, ada banyak kerangka kerja yang kuat yang menyederhanakan proses pengembangan.</p>
+
+        <h3>4.1. TensorFlow dan Keras</h3>
+        <ul>
+            <li>
+                <strong>TensorFlow:</strong> Dikembangkan oleh Google, TensorFlow adalah salah satu kerangka kerja Deep Learning paling populer dan komprehensif. Ia menyediakan API tingkat rendah dan tinggi untuk membangun dan melatih model. Dikenal dengan skalabilitasnya untuk produksi dan lingkungan terdistribusi.
+            </li>
+            <li>
+                <strong>Keras:</strong> Keras adalah API tingkat tinggi yang berjalan di atas TensorFlow (dan sebelumnya juga Theano atau CNTK). Keras dirancang untuk kemudahan penggunaan dan prototipe cepat. Sintaksisnya intuitif dan memungkinkan pembangunan jaringan saraf yang kompleks hanya dengan beberapa baris kode. Bagi pemula, Keras yang terintegrasi dalam TensorFlow adalah titik awal yang sangat direkomendasikan.
+                <pre><code>
+import tensorflow as tf
+from tensorflow import keras
+from tensorflow.keras import layers
+
+# Membuat model Sequential
+model = keras.Sequential([
+    layers.Dense(64, activation="relu", input_shape=(784,)),
+    layers.Dense(64, activation="relu"),
+    layers.Dense(10, activation="softmax")
+])
+
+# Mengkompilasi model
+model.compile(optimizer="adam",
+              loss="sparse_categorical_crossentropy",
+              metrics=["accuracy"])
+
+# Melatih model (contoh dengan data dummy)
+# model.fit(x_train, y_train, epochs=10, batch_size=32)
+                </code></pre>
+            </li>
+        </ul>
+
+        <h3>4.2. PyTorch</h3>
+        <ul>
+            <li>
+                <strong>PyTorch:</strong> Dikembangkan oleh Facebook (Meta), PyTorch adalah kerangka kerja Deep Learning populer lainnya yang dikenal dengan "grafik komputasi dinamis" (<em>dynamic computation graphs</em>). Ini memberikan fleksibilitas yang lebih besar dan pengalaman debugging yang lebih mudah dibandingkan TensorFlow versi lama. PyTorch sangat populer di kalangan peneliti dan sering digunakan untuk riset mutakhir.
+                <pre><code>
+import torch
+import torch.nn as nn
+import torch.optim as optim
+
+# Mendefinisikan model dengan kelas
+class SimpleNN(nn.Module):
+    def __init__(self):
+        super(SimpleNN, self).__init__()
+        self.fc1 = nn.Linear(784, 64)
+        self.relu = nn.ReLU()
+        self.fc2 = nn.Linear(64, 64)
+        self.fc3 = nn.Linear(64, 10)
+        self.softmax = nn.LogSoftmax(dim=1)
+
+    def forward(self, x):
+        x = self.fc1(x)
+        x = self.relu(x)
+        x = self.fc2(x)
+        x = self.relu(x)
+        x = self.fc3(x)
+        return self.softmax(x)
+
+# Membuat instance model
+model = SimpleNN()
+
+# Mendefinisikan optimizer dan fungsi kerugian
+# optimizer = optim.Adam(model.parameters(), lr=0.001)
+# loss_fn = nn.NLLLoss()
+
+# Contoh forward pass dengan data dummy
+# input_data = torch.randn(1, 784)
+# output = model(input_data)
+                </code></pre>
+            </li>
+        </ul>
+
+        <h3>4.3. Perbandingan Singkat</h3>
+        <ul>
+            <li><strong>Keras (dengan TensorFlow):</strong> Terbaik untuk pemula dan prototipe cepat karena kemudahan penggunaan.</li>
+            <li><strong>TensorFlow (API tingkat rendah):</strong> Memberikan kontrol penuh, ideal untuk proyek skala besar, deployment produksi, dan penelitian yang memerlukan kustomisasi mendalam.</li>
+            <li><strong>PyTorch:</strong> Pilihan populer di kalangan peneliti dan mereka yang menghargai fleksibilitas dan debugging yang mudah. Memiliki komunitas yang berkembang pesat.</li>
+        </ul>
+        <p>Pilihan kerangka kerja seringkali tergantung pada preferensi pribadi, kebutuhan proyek, dan lingkungan kerja.</p>
+
+        <h2>5. Aplikasi Deep Learning di Berbagai Bidang</h2>
+
+        <p>Deep Learning telah merevolusi banyak industri dan memungkinkan kemampuan yang sebelumnya dianggap fiksi ilmiah. Berikut beberapa area aplikasi utamanya:</p>
+
+        <h3>5.1. Penglihatan Komputer (Computer Vision - CV)</h3>
+        <p>CV adalah bidang di mana Deep Learning telah mencapai kesuksesan paling dramatis, berkat CNN. Aplikasi meliputi:</p>
+        <ul>
+            <li>
+                <strong>Pengenalan Gambar:</strong> Mengidentifikasi dan mengklasifikasikan objek, hewan, orang, atau adegan dalam gambar atau video. Contoh: Google Photos yang secara otomatis mengelompokkan foto berdasarkan objek atau wajah.
+            </li>
+            <li>
+                <strong>Deteksi Objek:</strong> Mengidentifikasi lokasi dan jenis banyak objek dalam sebuah gambar. Penting untuk mobil otonom (mendeteksi pejalan kaki, kendaraan lain, rambu lalu lintas) dan sistem pengawasan.
+            </li>
+            <li>
+                <strong>Segmentasi Gambar:</strong> Membagi gambar menjadi segmen piksel untuk memisahkan objek dari latar belakang. Digunakan dalam pengeditan foto (efek latar belakang bokeh), pencitraan medis.
+            </li>
+            <li>
+                <strong>Pengenalan Wajah:</strong> Sistem keamanan, otentikasi biometrik, tag foto otomatis di media sosial.
+            </li>
+            <li>
+                <strong>Visi Medis:</strong> Membantu dokter mendeteksi penyakit dari gambar medis (MRI, CT scan, X-ray) seperti tumor, retinopati diabetik.
+            </li>
+        </ul>
+
+        <h3>5.2. Pemrosesan Bahasa Alami (Natural Language Processing - NLP)</h3>
+        <p>NLP adalah bidang yang berfokus pada interaksi antara komputer dan bahasa manusia. Deep Learning, terutama dengan RNN, LSTM, dan Transformer, telah mengubah NLP:</p>
+        <ul>
+            <li>
+                <strong>Penerjemahan Mesin:</strong> Sistem seperti Google Translate yang dapat menerjemahkan teks antar bahasa dengan akurasi yang semakin meningkat.
+            </li>
+            <li>
+                <strong>Analisis Sentimen:</strong> Menentukan sentimen (positif, negatif, netral) di balik suatu teks, berguna untuk analisis ulasan produk atau media sosial.
+            </li>
+            <li>
+                <strong>Chatbot dan Asisten Virtual:</strong> Asisten suara seperti Siri, Google Assistant, dan Alexa; chatbot layanan pelanggan yang dapat memahami pertanyaan pengguna.
+            </li>
+            <li>
+                <strong>Pembuatan Teks (Text Generation):</strong> Menulis berita, ringkasan, atau bahkan kode program berdasarkan prompt. Model bahasa besar (LLMs) seperti GPT adalah contoh utama.
+            </li>
+            <li>
+                <strong>Pencarian Informasi dan Sistem Tanya Jawab:</strong> Meningkatkan relevansi hasil pencarian dan memberikan jawaban langsung untuk pertanyaan.
+            </li>
+        </ul>
+
+        <h3>5.3. Pengenalan Suara (Speech Recognition)</h3>
+        <p>Mengubah ucapan manusia menjadi teks. Ini adalah dasar dari:</p>
+        <ul>
+            <li>
+                <strong>Asisten Suara:</strong> Mengaktifkan perintah suara pada perangkat.
+            </li>
+            <li>
+                <strong>Dikte:</strong> Mendikte teks ke komputer.
+            </li>
+            <li>
+                <strong>Transkripsi Video/Audio:</strong> Membuat teks dari rekaman rapat, ceramah, atau podcast.
+            </li>
+        </ul>
+
+        <h3>5.4. Sistem Rekomendasi</h3>
+        <p>Deep Learning digunakan untuk memahami preferensi pengguna dan merekomendasikan produk, film, musik, atau berita yang relevan:</p>
+        <ul>
+            <li>
+                <strong>E-commerce:</strong> Merekomendasikan produk berdasarkan riwayat pembelian dan penjelajahan.
+            </li>
+            <li>
+                <strong>Streaming Media:</strong> Netflix, Spotify merekomendasikan konten yang sesuai dengan selera Anda.
+            </li>
+            <li>
+                <strong>Media Sosial:</strong> Menyarankan teman, grup, atau konten yang mungkin Anda sukai.
+            </li>
+        </ul>
+
+        <h3>5.5. Kesehatan (Healthcare)</h3>
+        <ul>
+            <li>
+                <strong>Diagnosis Medis:</strong> Membantu mendiagnosis penyakit dari citra medis (X-ray, MRI), atau dari data rekam medis pasien.
+            </li>
+            <li>
+                <strong>Penemuan Obat:</strong> Mempercepat penemuan molekul obat baru.
+            </li>
+            <li>
+                <strong>Prediksi Risiko Penyakit:</strong> Mengidentifikasi pasien yang berisiko tinggi terhadap penyakit tertentu.
+            </li>
+        </ul>
+
+        <h3>5.6. Keuangan (Finance)</h3>
+        <ul>
+            <li>
+                <strong>Deteksi Penipuan (Fraud Detection):</strong> Mengidentifikasi transaksi kartu kredit atau klaim asuransi yang mencurigakan.
+            </li>
+            <li>
+                <strong>Perdagangan Algoritmik (Algorithmic Trading):</strong> Memprediksi pergerakan pasar saham.
+            </li>
+            <li>
+                <strong>Penilaian Risiko Kredit:</strong> Mengevaluasi kelayakan kredit seseorang.
+            </li>
+        </ul>
+
+        <h3>5.7. Kendaraan Otonom (Autonomous Vehicles)</h3>
+        <p>Deep Learning adalah komponen kunci dalam mobil tanpa pengemudi, memungkinkan mereka untuk:</p>
+        <ul>
+            <li>
+                <strong>Mengenali Lingkungan:</strong> Mendeteksi jalur, rambu jalan, pejalan kaki, kendaraan lain, dan hambatan.
+            </li>
+            <li>
+                <strong>Membuat Keputusan:</strong> Mengemudi, berbelok, berhenti, dan berakselerasi dengan aman.
+            </li>
+        </ul>
+
+        <h2>6. Tantangan dan Pertimbangan Etika dalam Deep Learning</h2>
+
+        <p>Meskipun Deep Learning menawarkan potensi yang luar biasa, ada juga tantangan signifikan dan pertimbangan etika yang harus dihadapi.</p>
+
+        <h3>6.1. Tantangan Teknis</h3>
+        <ul>
+            <li>
+                <strong>Ketergantungan Data Besar:</strong> Model Deep Learning membutuhkan sejumlah besar data berlabel untuk dilatih secara efektif. Mendapatkan dan melabeli data ini bisa sangat mahal dan memakan waktu.
+            </li>
+            <li>
+                <strong>Daya Komputasi yang Tinggi:</strong> Melatih model Deep Learning, terutama yang besar, membutuhkan daya komputasi yang sangat besar (GPU/TPU) yang mahal dan mengonsumsi energi.
+            </li>
+            <li>
+                <strong>Masalah <em>Black Box</em> (Kotak Hitam):</strong> Model Deep Learning seringkali sulit untuk diinterpretasikan atau dijelaskan. Sulit untuk memahami mengapa model membuat keputusan tertentu, yang dapat menjadi masalah dalam aplikasi kritis seperti medis atau keuangan. Ini dikenal sebagai masalah <strong>XAI (Explainable AI)</strong>.
+            </li>
+            <li>
+                <strong>Sensitivitas terhadap Data Input:</strong> Model DL bisa sangat sensitif terhadap perubahan kecil atau gangguan pada data input, bahkan yang tidak terdeteksi oleh mata manusia (<em>adversarial attacks</em>).
+            </li>
+            <li>
+                <strong>Hyperparameter Tuning:</strong> Menemukan kombinasi <em>hyperparameter</em> (tingkat pembelajaran, jumlah lapisan, ukuran batch, dll.) yang optimal untuk model dapat menjadi proses yang sulit dan memakan waktu.
+            </li>
+            <li>
+                <strong><em>Catastrophic Forgetting</em>:</strong> Model yang dilatih untuk tugas baru dapat "melupakan" apa yang telah dipelajari dari tugas-tugas sebelumnya, suatu masalah dalam <em>continual learning</em>.
+            </li>
+        </ul>
+
+        <h3>6.2. Pertimbangan Etika</h3>
+        <ul>
+            <li>
+                <strong>Bias Data:</strong> Jika data pelatihan tidak representatif atau mengandung bias sosial, model Deep Learning akan mempelajari bias tersebut dan mereproduksinya, bahkan memperparahnya. Ini dapat menyebabkan diskriminasi dalam sistem perekrutan, penegakan hukum, atau pinjaman.
+            </li>
+            <li>
+                <strong>Privasi dan Keamanan:</strong> Penggunaan data pribadi dalam pelatihan model menimbulkan kekhawatiran privasi. Ada juga risiko bahwa model dapat direkayasa balik untuk mengungkapkan informasi sensitif dari data pelatihan.
+            </li>
+            <li>
+                <strong>Transparansi dan Akuntabilitas:</strong> Karena sifat <em>black box</em>, sulit untuk menuntut akuntabilitas ketika model membuat kesalahan atau keputusan yang tidak adil. Siapa yang bertanggung jawab ketika sebuah AI membuat keputusan yang merugikan?
+            </li>
+            <li>
+                <strong>Penggunaan yang Tidak Etis:</strong> Teknologi Deep Learning dapat disalahgunakan, seperti untuk pengawasan massal, pembuatan berita palsu (<em>deepfakes</em>), atau senjata otonom.
+            </li>
+            <li>
+                <strong>Dampak terhadap Pekerjaan:</strong> Otomatisasi melalui Deep Learning dapat menggantikan pekerjaan manusia, memunculkan pertanyaan tentang masa depan pekerjaan dan kebutuhan untuk pelatihan ulang tenaga kerja.
+            </li>
+            <li>
+                <strong>Keamanan AI:</strong> Memastikan bahwa sistem AI berperilaku sesuai dengan niat manusia dan tidak menimbulkan risiko yang tidak diinginkan, terutama dengan semakin canggihnya AI.
+            </li>
+        </ul>
+
+        <blockquote>
+            Mengembangkan solusi Deep Learning tidak hanya membutuhkan keahlian teknis tetapi juga pemahaman mendalam tentang dampak sosial dan etika. Penting untuk selalu mempertimbangkan implikasi bias, privasi, dan transparansi dalam setiap proyek AI.
+        </blockquote>
+
+        <h2>7. Langkah Memulai Belajar Deep Learning</h2>
+
+        <p>Tertarik untuk terjun ke dunia Deep Learning? Berikut adalah panduan langkah demi langkah untuk memulai perjalanan Anda.</p>
+
+        <h3>7.1. Prasyarat yang Direkomendasikan</h3>
+        <ul>
+            <li>
+                <strong>Matematika Dasar:</strong>
+                <ul>
+                    <li><strong>Aljabar Linier:</strong> Pemahaman tentang vektor, matriks, perkalian matriks, dan operasi dasar lainnya sangat penting karena data dan operasi dalam NN banyak menggunakan representasi matriks.</li>
+                    <li><strong>Kalkulus Diferensial:</strong> Memahami konsep turunan dan gradien sangat penting untuk memahami cara kerja backpropagation dan optimisasi.</li>
+                    <li><strong>Probabilitas dan Statistik:</strong> Konsep dasar seperti distribusi probabilitas, rata-rata, varians, dan teorema Bayes membantu memahami fungsi kerugian dan evaluasi model.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Pemrograman Python:</strong> Python adalah bahasa standar de facto untuk Deep Learning karena ekosistemnya yang kaya akan pustaka (TensorFlow, PyTorch, NumPy, Pandas, Matplotlib). Anda harus nyaman dengan sintaksis Python, struktur data, dan konsep pemrograman berorientasi objek dasar.
+            </li>
+            <li>
+                <strong>Dasar-dasar Machine Learning:</strong> Memiliki pemahaman tentang konsep dasar Machine Learning (misalnya, regresi, klasifikasi, <em>overfitting/underfitting</em>, validasi silang) akan membuat transisi ke Deep Learning lebih mulus.</li>
+        </ul>
+
+        <h3>7.2. Sumber Belajar yang Direkomendasikan</h3>
+        <ul>
+            <li>
+                <strong>Kursus Online:</strong>
+                <ul>
+                    <li><strong>Coursera:</strong> "Deep Learning Specialization" oleh Andrew Ng (deeplearning.ai) adalah salah satu kursus terbaik untuk memulai.</li>
+                    <li><strong>fast.ai:</strong> "Practical Deep Learning for Coders" adalah kursus yang sangat praktis dan berorientasi kode.</li>
+                    <li><strong>edX:</strong> Menawarkan kursus dari universitas terkemuka.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Buku:</strong>
+                <ul>
+                    <li>"Deep Learning" oleh Ian Goodfellow, Yoshua Bengio, dan Aaron Courville (sering disebut "Bible of Deep Learning").</li>
+                    <li>"Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow" oleh Aurélien Géron (sangat praktis).</li>
+                    <li>"Deep Learning with Python" oleh François Chollet (pencipta Keras).</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Dokumentasi Framework:</strong> Dokumentasi resmi TensorFlow dan PyTorch adalah sumber daya yang luar biasa untuk memahami cara menggunakan kerangka kerja tersebut.
+            </li>
+            <li>
+                <strong>Blog dan Tutorial:</strong> Banyak blog dan situs web seperti Towards Data Science, Machine Learning Mastery, dan Analytics Vidhya menawarkan tutorial dan artikel mendalam.
+            </li>
+            <li>
+                <strong>Komunitas:</strong> Bergabunglah dengan komunitas online (Reddit r/MachineLearning, forum diskusi) untuk bertanya dan belajar dari orang lain.
+            </li>
+        </ul>
+
+        <h3>7.3. Lingkungan Pengembangan</h3>
+        <ul>
+            <li>
+                <strong>Google Colaboratory (Colab):</strong> Sangat direkomendasikan untuk pemula. Ini adalah lingkungan Jupyter Notebook berbasis cloud yang menyediakan akses gratis ke GPU, memungkinkan Anda untuk menjalankan kode Deep Learning tanpa perlu menyiapkan perangkat keras lokal.
+            </li>
+            <li>
+                <strong>Jupyter Notebook/Lab:</strong> Lingkungan interaktif yang populer untuk pengembangan Deep Learning lokal, memungkinkan Anda untuk menulis kode, melihat output, dan menyertakan visualisasi dalam satu dokumen.
+            </li>
+            <li>
+                <strong>PyCharm/VS Code:</strong> Untuk proyek yang lebih besar atau saat Anda merasa lebih nyaman dengan IDE (Integrated Development Environment) tradisional.
+            </li>
+        </ul>
+
+        <h3>7.4. Proyek Pertama Anda</h3>
+        <p>Cara terbaik untuk belajar adalah dengan melakukan. Mulailah dengan proyek-proyek sederhana dan secara bertahap tingkatkan kompleksitasnya:</p>
+        <ol>
+            <li>
+                <strong>Klasifikasi Gambar MNIST:</strong> Klasifikasikan angka tulisan tangan. Ini adalah "Hello World" Deep Learning dan merupakan titik awal yang bagus untuk belajar CNN dasar.
+            </li>
+            <li>
+                <strong>Klasifikasi Gambar CIFAR-10:</strong> Dataset gambar yang lebih kompleks untuk menguji kemampuan CNN Anda.
+            </li>
+            <li>
+                <strong>Analisis Sentimen Teks:</strong> Gunakan RNN/LSTM untuk mengklasifikasikan sentimen ulasan film.
+            </li>
+            <li>
+                <strong>Regresi dengan Data Tabular:</strong> Gunakan jaringan saraf feedforward untuk memprediksi harga rumah atau nilai lainnya dari data tabular.
+            </li>
+            <li>
+                <strong>Transfer Gaya Gambar:</strong> Eksperimen dengan GAN atau model pre-trained untuk mengubah gaya gambar.
+            </li>
+        </ol>
+        <p>Fokus pada pemahaman mengapa setiap langkah dilakukan, bagaimana arsitektur bekerja, dan bagaimana mengevaluasi kinerja model. Jangan takut untuk membuat kesalahan; itu adalah bagian dari proses pembelajaran.</p>
+
+        <h2>8. Masa Depan Deep Learning</h2>
+
+        <p>Deep Learning adalah bidang yang terus berkembang dengan kecepatan yang luar biasa. Berikut adalah beberapa arah dan tren yang mungkin akan kita lihat di masa depan:</p>
+
+        <h3>8.1. Model yang Lebih Besar dan Lebih Cerdas</h3>
+        <p>Ukuran model terus meningkat, memungkinkan mereka untuk belajar representasi yang lebih kaya dan melakukan tugas yang lebih kompleks. Ini akan berlanjut, didorong oleh peningkatan daya komputasi dan teknik pelatihan yang lebih efisien. Model-model ini tidak hanya akan lebih baik dalam tugas spesifik tetapi juga akan memiliki kemampuan untuk melakukan berbagai tugas (<em>multi-modal</em> dan <em>general-purpose AI</em>).</p>
+
+        <h3>8.2. Efisiensi dan Keberlanjutan</h3>
+        <p>Meskipun model menjadi lebih besar, ada dorongan kuat untuk membuat mereka lebih efisien dalam hal komputasi dan energi. Penelitian berlanjut pada teknik seperti <em>model pruning</em>, <em>quantization</em>, dan <em>knowledge distillation</em> untuk membuat model lebih ringan dan dapat diterapkan pada perangkat dengan sumber daya terbatas (<em>edge AI</em>).</p>
+
+        <h3>8.3. AI yang Dapat Dijelaskan (Explainable AI - XAI)</h3>
+        <p>Karena pentingnya transparansi, terutama di bidang-bidang sensitif, akan ada fokus yang lebih besar pada pengembangan metode yang memungkinkan kita untuk memahami mengapa model Deep Learning membuat keputusan tertentu. Ini akan membangun kepercayaan dan memungkinkan debugging yang lebih baik.</p>
+
+        <h3>8.4. Pembelajaran Federasi dan Privasi</h3>
+        <p>Dengan meningkatnya kekhawatiran privasi, teknik seperti <strong>Pembelajaran Federasi (Federated Learning)</strong> akan menjadi lebih penting. Ini memungkinkan model untuk dilatih pada data yang didistribusikan di banyak perangkat tanpa data tersebut pernah meninggalkan perangkat lokal, sehingga menjaga privasi pengguna.</p>
+
+        <h3>8.5. Deep Learning Generatif yang Lebih Canggih</h3>
+        <p>GAN dan Transformer telah membuka jalan bagi AI generatif. Di masa depan, kita bisa mengharapkan model yang mampu menghasilkan konten yang lebih realistis dan kreatif di berbagai modalitas (teks, gambar, audio, video) dengan kontrol yang lebih presisi.</p>
+
+        <h3>8.6. Peningkatan <em>Reinforcement Learning</em></h3>
+        <p><strong>Reinforcement Learning (RL)</strong>, di mana agen belajar melalui coba-coba dan imbalan, telah membuat kemajuan signifikan, terutama ketika dikombinasikan dengan Deep Learning (<em>Deep Reinforcement Learning</em>). Ini memiliki potensi besar dalam robotika, permainan, dan sistem kontrol otonom.</p>
+
+        <h3>8.7. Penerapan yang Lebih Luas dan Interdisipliner</h3>
+        <p>Deep Learning akan terus menyebar ke bidang-bidang baru, dari ilmu material hingga penemuan iklim, dari seni hingga pendidikan, mempercepat inovasi di berbagai disiplin ilmu.</p>
+
+        <h2>Kesimpulan</h2>
+
+        <p>Deep Learning adalah salah satu teknologi paling transformatif di zaman kita, dengan kemampuan untuk memecahkan masalah kompleks yang sebelumnya tak terpecahkan dan mendorong batas-batas apa yang dapat dilakukan oleh mesin. Dari dasar-dasar jaringan saraf dan proses pembelajaran backpropagation, hingga arsitektur canggih seperti CNN, RNN, Transformer, dan GAN, kita telah melihat bagaimana Deep Learning memberdayakan aplikasi yang luas di berbagai sektor.</p>
+
+        <p>Meskipun ada tantangan signifikan, baik teknis maupun etika, bidang ini terus berkembang pesat, didorong oleh penelitian yang inovatif, peningkatan daya komputasi, dan ketersediaan data. Bagi individu yang tertarik untuk belajar dan berkontribusi di bidang ini, ada banyak sumber daya yang tersedia untuk memulai perjalanan Anda, mulai dari memahami prasyarat matematika dan pemrograman, hingga mengambil kursus online dan mengerjakan proyek-proyek praktis.</p>
+
+        <p>Dengan pemahaman yang kokoh tentang konsep-konsep dasar, kemauan untuk terus belajar, dan kesadaran akan tanggung jawab etis, Anda dapat menjadi bagian dari gelombang inovasi Deep Learning berikutnya. Masa depan AI dan Deep Learning menjanjikan kemungkinan-kemungkinan yang tak terbatas, dan sekarang adalah waktu yang tepat untuk menjadi bagian dari perjalanan yang menarik ini. Selamat belajar dan berkarya!</p>
+
+    </main>
+<div class='related-posts'><h3>Related Posts</h3><ul><li><a href="/pengalaman-kerja-driver-di-cv">Pengalaman Kerja Driver Di Cv</a></li>
+<li><a href="/pengamalan-sila-pertama-di-lingkungan-rumah">Pengamalan Sila Pertama Di Lingkungan Rumah</a></li>
+<li><a href="/pengalaman-hamil-setelah-caesar">Pengalaman Hamil Setelah Caesar</a></li>
+<li><a href="/pengalaman-injection-adalah">Pengalaman Injection Adalah</a></li>
+<li><a href="/pengalaman-belajar-biologi">Pengalaman Belajar Biologi</a></li>
+<li><a href="/tanpa-pengalaman-organisasi-cv-fresh-graduate">Tanpa Pengalaman Organisasi Cv Fresh Graduate</a></li>
+<li><a href="/pengalaman-empirik-artinya">Pengalaman Empirik Artinya</a></li>
+<li><a href="/pengalaman-kuliah-jurusan-matematika">Pengalaman Kuliah Jurusan Matematika</a></li>
+<li><a href="/pengalaman-kerja-riwayat-hidup">Pengalaman Kerja Riwayat Hidup</a></li>
+<li><a href="/pengalaman-kerja-jaga-stand">Pengalaman Kerja Jaga Stand</a></li></ul></div>
+<script src="/ik.js"></script>
+</body>
+</html>

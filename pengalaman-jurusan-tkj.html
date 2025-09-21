@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengalaman Jurusan TKJ: Petualangan Dunia IT & Jaringan</title>
+    <meta name="description" content="Selami pengalaman mendalam di jurusan TKJ, dari perakitan komputer hingga jaringan kompleks. Sebuah perjalanan di dunia teknologi yang menantang dan inspiratif.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Variabel Warna Sejuk & Cerah */
+        :root {
+            --bg-light: #f0faff; /* Pale Sky Blue - Sangat Cerah */
+            --text-dark: #333;   /* Abu Tua - Tidak terlalu gelap */
+            --heading-color-main: #007bff; /* Biru Cerah - Utama */
+            --heading-color-sub: #28a745;  /* Hijau Cerah - Sekunder */
+            --accent-color: #17a2b8; /* Cyan - Aksen */
+            --border-light: #e0e0e0; /* Abu terang untuk border */
+            --link-color: #007bff;
+            --link-hover-color: #0056b3;
+            --code-bg: #e9ecef; /* Abu muda untuk kode */
+            --code-text: #bd4147; /* Merah kecoklatan untuk kode */
+            --quote-border: #adb5bd; /* Abu sedang untuk kutipan */
+        }
+
+        /* Reset & Global Styling */
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.7;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Container untuk Konten Utama */
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: #ffffff; /* Putih bersih */
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            border: 1px solid var(--border-light);
+            box-sizing: border-box; /* Pastikan padding masuk dalam lebar */
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--border-light);
+        }
+
+        header h1 {
+            font-family: 'Roboto', sans-serif;
+            font-weight: 700;
+            color: var(--heading-color-main);
+            font-size: 2.8em;
+            line-height: 1.2;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: var(--accent-color);
+            font-weight: 400;
+        }
+
+        /* Typography */
+        h2, h3, h4, h5, h6 {
+            font-family: 'Roboto', sans-serif;
+            font-weight: 700;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+
+        h2 {
+            color: var(--heading-color-main);
+            font-size: 2.2em;
+            border-bottom: 1px solid var(--border-light);
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: var(--heading-color-sub);
+            font-size: 1.8em;
+            margin-top: 30px;
+        }
+
+        h4 {
+            color: var(--accent-color);
+            font-size: 1.5em;
+            margin-top: 25px;
+        }
+
+        p {
+            margin-bottom: 1.2em;
+            text-align: justify;
+        }
+
+        a {
+            color: var(--link-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--link-hover-color);
+            text-decoration: underline;
+        }
+
+        ul, ol {
+            margin-bottom: 1.5em;
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 0.8em;
+        }
+
+        /* Images */
+        figure {
+            margin: 30px 0;
+            text-align: center;
+            background-color: #f8f9fa; /* Sangat terang untuk latar gambar */
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid var(--border-light);
+        }
+
+        figure img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            border-radius: 6px;
+        }
+
+        figcaption {
+            font-size: 0.95em;
+            color: #6c757d;
+            margin-top: 15px;
+            line-height: 1.5;
+            font-style: italic;
+        }
+
+        /* Kode & Kutipan */
+        code {
+            font-family: 'Roboto Mono', monospace;
+            background-color: var(--code-bg);
+            color: var(--code-text);
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+
+        blockquote {
+            background-color: #e6f7ff; /* Biru muda sangat terang */
+            border-left: 5px solid var(--quote-border);
+            margin: 30px 0;
+            padding: 20px 25px;
+            font-style: italic;
+            color: #555;
+            border-radius: 6px;
+        }
+
+        blockquote p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Utility Classes */
+        .text-center {
+            text-align: center;
+        }
+        .highlight {
+            background-color: #fff3cd; /* Kuning cerah */
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-weight: bold;
+            color: #856404; /* Kuning gelap */
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                margin: 20px auto;
+                padding: 15px;
+                border-radius: 8px;
+            }
+
+            header h1 {
+                font-size: 2.2em;
+            }
+
+            header p {
+                font-size: 1em;
+            }
+
+            h2 {
+                font-size: 1.8em;
+            }
+
+            h3 {
+                font-size: 1.5em;
+            }
+
+            h4 {
+                font-size: 1.3em;
+            }
+
+            figure {
+                margin: 20px 0;
+                padding: 10px;
+            }
+
+            figcaption {
+                font-size: 0.85em;
+                margin-top: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                margin: 10px auto;
+                padding: 10px;
+                border-radius: 5px;
+            }
+
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            header p {
+                font-size: 0.9em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            h3 {
+                font-size: 1.3em;
+            }
+
+            h4 {
+                font-size: 1.1em;
+            }
+
+            p {
+                font-size: 0.95em;
+            }
+
+            ul, ol {
+                padding-left: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Pengalaman Jurusan TKJ: Petualangan Dunia IT & Jaringan</h1>
+            <p>Mengeksplorasi Jejak Pembelajaran dan Tantangan di Bidang Teknik Komputer dan Jaringan</p>
+        </header>
+
+        <main>
+            <p>Memilih jurusan Teknik Komputer dan Jaringan (TKJ) di sekolah menengah kejuruan adalah sebuah keputusan yang membuka gerbang ke dunia yang penuh dengan tantangan, inovasi, dan pembelajaran tiada henti. Bukan sekadar belajar merakit komputer atau memasang kabel jaringan, TKJ adalah sebuah perjalanan komprehensif yang membentuk cara berpikir logis, keterampilan problem-solving, serta pemahaman mendalam tentang bagaimana teknologi di sekitar kita bekerja. Artikel ini akan mengupas tuntas pengalaman saya di jurusan TKJ, mulai dari awal ketertarikan hingga proyek-proyek akhir yang paling berkesan, serta bagaimana semua itu membentuk fondasi karier dan pengembangan diri saya di masa depan.</p>
+
+            <figure>
+                <svg width="100%" height="auto" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="50" y="30" width="150" height="100" rx="10" fill="#E6F2FF"/>
+                    <rect x="60" y="40" width="130" height="80" rx="5" fill="#FFFFFF"/>
+                    <circle cx="125" cy="145" r="8" fill="#FFC107"/>
+                    <path d="M125 130L125 155" stroke="#FFC107" stroke-width="2" stroke-linecap="round"/>
+                    <rect x="90" y="160" width="70" height="15" rx="3" fill="#007bff"/>
+                    <circle cx="280" cy="80" r="10" fill="#28A745"/>
+                    <circle cx="330" cy="80" r="10" fill="#17A2B8"/>
+                    <circle cx="230" cy="80" r="10" fill="#FFC107"/>
+                    <path d="M200 80H220" stroke="#6C757D" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M240 80H260" stroke="#6C757D" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M290 80H310" stroke="#6C757D" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M340 80H360" stroke="#6C757D" stroke-width="3" stroke-linecap="round"/>
+                    <text x="125" y="70" font-family="Roboto" font-size="24" fill="#007bff" text-anchor="middle">PC</text>
+                    <text x="280" y="110" font-family="Roboto" font-size="16" fill="#6C757D" text-anchor="middle">Network</text>
+                    <text x="330" y="110" font-family="Roboto" font-size="16" fill="#6C757D" text-anchor="middle">Cloud</text>
+                </svg>
+                <figcaption>Visualisasi sederhana tentang komponen PC dan konsep jaringan yang menjadi inti pembelajaran TKJ.</figcaption>
+            </figure>
+
+            <h2>Awal Mula Ketertarikan: Mengapa TKJ?</h2>
+            <p>Sejak kecil, saya sudah memiliki ketertarikan yang besar terhadap teknologi, terutama komputer. Saya ingat betul bagaimana saya menghabiskan berjam-jam di depan layar, bukan hanya untuk bermain game, tetapi juga untuk mencoba memahami bagaimana perangkat itu bekerja. Rasa penasaran ini semakin kuat ketika saya melihat seorang kerabat yang bekerja sebagai teknisi komputer; dia bisa "menyembuhkan" komputer yang rusak hanya dengan beberapa sentuhan dan perintah. Momen itu menanamkan benih keinginan dalam diri saya: saya ingin bisa melakukan hal yang sama, saya ingin memahami logika di balik mesin-mesin ini. Jurusan TKJ kemudian menjadi jawaban yang paling logis untuk menyalurkan dan mengembangkan minat tersebut. Saya melihatnya bukan hanya sebagai tempat belajar, tetapi sebagai sebuah arena untuk bertualang, menyelami setiap detail perangkat keras dan lunak, serta memahami seluk-beluk konektivitas yang menghubungkan kita semua.</p>
+            <p>Keputusan untuk masuk TKJ bukan tanpa pertimbangan. Banyak teman yang memilih jurusan umum atau jurusan kejuruan lain yang dianggap lebih "populer." Namun, saya percaya pada insting saya dan pada potensi besar bidang teknologi informasi. Saya membayangkan diri saya di masa depan sebagai seorang profesional yang tidak hanya mengerti teori, tetapi juga mahir dalam praktik. Ekspektasi saya saat itu adalah mendapatkan keterampilan yang sangat aplikatif, yang bisa langsung digunakan di dunia kerja. Saya ingin sebuah pendidikan yang fokus pada 'bagaimana' sesuatu bekerja, bukan hanya 'apa' itu. Dan TKJ, dengan kurikulumnya yang menekankan praktik dan proyek, terasa sangat cocok dengan visi tersebut.</p>
+            <p>Saya juga teringat akan janji-janji yang sering diucapkan oleh para guru pembimbing di sekolah, bahwa lulusan TKJ akan memiliki peluang kerja yang luas, mulai dari teknisi, administrator jaringan, hingga developer. Prospek inilah yang semakin memantapkan langkah saya. Meskipun awalnya saya hanya tahu "komputer itu benda yang dipakai untuk internet dan game," saya merasa ada dunia yang jauh lebih besar yang menanti untuk dijelajahi di balik layar monitor itu. Rasa ingin tahu yang tak terbendung itulah yang mendorong saya mantap memilih TKJ, sebuah pilihan yang kemudian terbukti menjadi salah satu keputusan paling formatif dalam hidup saya.</p>
+
+            <h2>Materi Pembelajaran Inti: Fondasi Pengetahuan dan Keterampilan</h2>
+            <p>Kurikulum TKJ dirancang untuk memberikan pemahaman menyeluruh tentang dunia komputer dan jaringan. Setiap mata pelajaran saling melengkapi, membangun fondasi pengetahuan yang kokoh dari dasar hingga konsep yang lebih kompleks. Proses pembelajarannya tidak hanya di kelas, tetapi juga sangat ditekankan pada praktikum di laboratorium, di mana teori yang didapat langsung diuji coba dengan perangkat nyata. Berikut adalah beberapa materi inti yang menjadi tulang punggung pendidikan di jurusan TKJ.</p>
+
+            <h3>Perakitan dan Perbaikan Komputer (Hardware)</h3>
+            <p>Salah satu mata pelajaran pertama yang kami geluti adalah <span class="highlight">perakitan dan perbaikan komputer</span>. Ini adalah babak pembuka yang sangat menarik, di mana kami diajari untuk mengenal setiap komponen komputer, mulai dari motherboard, CPU, RAM, hard drive, power supply, hingga kartu grafis. Kami belajar fungsi masing-masing komponen, bagaimana cara kerjanya, dan yang paling penting, bagaimana cara merakitnya menjadi sebuah sistem yang fungsional. Saya masih ingat sensasi saat pertama kali berhasil merakit komputer dari nol, dari tumpukan komponen menjadi sebuah mesin yang hidup dan beroperasi dengan baik. Rasa bangga dan pencapaian itu tak ternilai harganya.</p>
+            <p>Lebih dari sekadar merakit, kami juga diajarkan tentang <span class="highlight">diagnosa dan perbaikan kerusakan hardware</span>. Ini adalah bagian yang menantang namun sangat memuaskan. Kami belajar mengidentifikasi masalah umum seperti komputer tidak mau booting, layar biru (Blue Screen of Death), atau overheat. Proses diagnosis seringkali membutuhkan kesabaran, penalaran logis, dan penggunaan alat bantu seperti multitester atau software diagnostik. Setiap kali berhasil menemukan akar masalah dan memperbaikinya, rasanya seperti memecahkan teka-teki yang rumit. Pengetahuan ini sangat fundamental, karena tanpa pemahaman hardware yang baik, akan sulit untuk mengatasi masalah software atau jaringan yang mungkin terkait dengan komponen fisik.</p>
+            <p>Dalam sesi praktikum hardware, kami juga sering kali dihadapkan pada skenario nyata, misalnya "komputer ini mati total, apa yang salah?" atau "komputer ini sering restart sendiri, bagaimana cara memperbaikinya?" Melalui skenario-skenario ini, kami dilatih untuk berpikir kritis, sistematis, dan tidak mudah menyerah. Guru-guru selalu menekankan pentingnya <span class="highlight">keselamatan kerja</span>, seperti menggunakan gelang antistatis untuk mencegah kerusakan komponen akibat listrik statis, serta berhati-hati dalam menangani alat-alat. Pembelajaran hardware ini bukan hanya tentang komponen, tapi juga tentang proses berpikir, ketelitian, dan disiplin.</p>
+
+            <figure>
+                <svg width="100%" height="auto" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="50" y="30" width="100" height="100" rx="10" fill="#E6F2FF"/>
+                    <rect x="65" y="45" width="70" height="70" rx="5" fill="#FFFFFF"/>
+                    <circle cx="100" cy="150" r="10" fill="#FFC107"/>
+                    <rect x="70" y="165" width="60" height="15" rx="3" fill="#007bff"/>
+                    <path d="M200 80L220 60L240 80L220 100L200 80Z" fill="#28A745"/>
+                    <path d="M250 80L270 60L290 80L270 100L250 80Z" fill="#17A2B8"/>
+                    <path d="M300 80L320 60L340 80L320 100L300 80Z" fill="#FFC107"/>
+                    <path d="M220 80H250" stroke="#6C757D" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M270 80H300" stroke="#6C757D" stroke-width="3" stroke-linecap="round"/>
+                    <text x="100" y="85" font-family="Roboto" font-size="28" fill="#007bff" text-anchor="middle">PC</text>
+                    <text x="270" y="120" font-family="Roboto" font-size="18" fill="#6C757D" text-anchor="middle">Components & Tools</text>
+                </svg>
+                <figcaption>Representasi PC dan berbagai alat/komponen yang digunakan dalam perakitan dan perbaikan hardware.</figcaption>
+            </figure>
+
+            <h3>Instalasi dan Konfigurasi Sistem Operasi (Software)</h3>
+            <p>Setelah menguasai hardware, kami beralih ke dunia software, khususnya <span class="highlight">instalasi dan konfigurasi sistem operasi</span>. Kami tidak hanya belajar menginstal Windows, tetapi juga berbagai distribusi Linux seperti Ubuntu atau Debian. Proses instalasi ini mengajarkan kami tentang partisi hard drive, jenis-jenis sistem file (FAT32, NTFS, ext4), serta driver-driver perangkat keras yang esensial. Memahami perbedaan antara sistem operasi proprietary dan open source adalah wawasan yang sangat berharga, membuka mata kami pada filosofi perangkat lunak yang berbeda.</p>
+            <p>Lebih dari sekadar instalasi dasar, kami juga mendalami <span class="highlight">konfigurasi pasca-instalasi</span>, termasuk pengaturan jaringan, instalasi aplikasi esensial, dan optimasi performa sistem. Kami belajar bagaimana mengelola user account, mengatur hak akses, serta melakukan backup dan restore data. Keahlian ini sangat penting untuk memastikan sistem operasi berjalan optimal dan aman. Pengalaman menghadapi berbagai masalah saat instalasi, seperti driver yang tidak cocok atau bootloader yang rusak, melatih kami untuk menjadi pemecah masalah yang handal. Setiap kesalahan adalah pelajaran berharga yang memperdalam pemahaman kami.</p>
+            <p>Aspek keamanan juga ditekankan di sini. Kami diajarkan tentang pentingnya <span class="highlight">update sistem operasi</span> secara berkala, penggunaan antivirus yang efektif, serta firewall untuk melindungi sistem dari ancaman eksternal. Kami juga diperkenalkan pada konsep virtualisasi, di mana kami bisa menjalankan beberapa sistem operasi di atas satu hardware fisik menggunakan software seperti VirtualBox atau VMware. Ini adalah alat yang sangat powerful untuk eksperimen dan pengujian tanpa merusak sistem utama, dan menjadi bekal penting untuk memahami arsitektur server di masa depan.</p>
+
+            <h3>Jaringan Komputer Dasar dan Lanjut</h3>
+            <p>Bagian inilah yang mungkin menjadi inti dari jurusan TKJ: <span class="highlight">jaringan komputer</span>. Kami memulai dengan konsep dasar seperti apa itu jaringan, mengapa kita membutuhkannya, dan jenis-jenis jaringan (LAN, WAN, MAN). Kami belajar tentang topologi jaringan (star, bus, ring), media transmisi (kabel UTP, fiber optik, wireless), serta perangkat jaringan (hub, switch, router). Konsep <span class="highlight">OSI Layer dan TCP/IP Model</span> adalah fondasi yang harus kami pahami secara mendalam, karena ini menjelaskan bagaimana data bergerak dari satu komputer ke komputer lain.</p>
+            <p>Praktikum di lab jaringan adalah bagian yang paling seru. Kami belajar <span class="highlight">membuat kabel UTP straight dan cross</span> menggunakan tang crimping, menguji konektivitasnya, dan membangun jaringan lokal sederhana dari nol. Rasa puas ketika semua kabel terpasang dengan benar dan semua komputer bisa saling terhubung adalah pencapaian yang luar biasa. Kemudian, kami melangkah lebih jauh dengan <span class="highlight">konfigurasi IP address</span>, subnetting, dan penggunaan protokol jaringan seperti DHCP dan DNS. Memahami bagaimana setiap perangkat mendapatkan alamatnya dan bagaimana nama domain dipecahkan menjadi IP address adalah kunci untuk mengelola jaringan.</p>
+            <p>Pembelajaran semakin kompleks dengan materi <span class="highlight">router dan switch</span>. Kami belajar bagaimana mengkonfigurasi perangkat ini menggunakan command line interface (CLI) atau antarmuka web. Kami mengenal berbagai protokol routing seperti RIP, OSPF, dan EIGRP, yang memungkinkan router saling bertukar informasi rute untuk mengirimkan data antar jaringan yang berbeda. Konfigurasi VLAN (Virtual Local Area Network) juga menjadi bagian penting, mengajarkan kami bagaimana membagi satu jaringan fisik menjadi beberapa jaringan logis untuk keamanan dan efisiensi. Ini semua bukan hanya teori; setiap konsep langsung diaplikasikan pada perangkat keras Cisco atau Mikrotik di laboratorium, memberikan kami pengalaman langsung yang tak ternilai.</p>
+            <p>Aspek <span class="highlight">keamanan jaringan</span> juga mulai diperkenalkan. Kami belajar tentang firewall, VPN (Virtual Private Network), serta konsep dasar keamanan seperti otentikasi, otorisasi, dan enkripsi. Meskipun bukan fokus utama, pemahaman dasar ini sangat penting untuk membangun jaringan yang tidak hanya fungsional tetapi juga aman dari ancaman siber. Setiap konfigurasi yang kami lakukan selalu diiringi dengan pertimbangan keamanan, sebuah kebiasaan yang sangat berguna di dunia IT yang terus berkembang ini.</p>
+
+            <blockquote>
+                "Jurusan TKJ mengajarkan bahwa setiap masalah adalah peluang untuk belajar dan setiap kegagalan adalah langkah menuju keberhasilan yang lebih besar."
+            </blockquote>
+
+            <h3>Dasar Pemrograman dan Web Development (Pengantar)</h3>
+            <p>Meskipun fokus utama TKJ adalah hardware dan jaringan, beberapa sekolah juga memberikan <span class="highlight">pengantar dasar pemrograman dan web development</span>. Ini adalah bonus yang sangat berharga, karena di era digital ini, pemahaman tentang bagaimana aplikasi dan website dibangun adalah sebuah keharusan. Kami mungkin tidak menjadi programmer ahli, tetapi kami mendapatkan dasar-dasar logika pemrograman yang bisa sangat berguna dalam scripting untuk otomasi tugas jaringan atau troubleshooting.</p>
+            <p>Kami diajarkan tentang <span class="highlight">HTML dan CSS</span> untuk membangun struktur dan tampilan dasar sebuah halaman web. Pengalaman pertama membuat halaman web statis sendiri dengan kode-kode sederhana adalah sesuatu yang sangat menyenangkan. Ini membuka perspektif baru bahwa teknologi bukan hanya tentang mesin yang bekerja, tetapi juga tentang bagaimana kita bisa berinteraksi dengannya dan menciptakan sesuatu yang baru. Kami juga mungkin diperkenalkan pada dasar-dasar JavaScript untuk interaktivitas sederhana, atau bahkan konsep database melalui MySQL untuk mengelola data.</p>
+            <p>Pengetahuan dasar ini sangat membantu kami memahami <span class="highlight">bagaimana aplikasi web berinteraksi dengan server dan jaringan</span>. Sebagai seorang teknisi atau administrator jaringan, seringkali kita perlu memahami alur kerja sebuah aplikasi untuk bisa mendiagnosis masalah konektivitas atau performa yang mungkin terjadi. Jadi, meskipun bukan jurusan khusus pemrograman, pengantar ini memberikan gambaran yang lebih lengkap tentang ekosistem IT secara keseluruhan, dan juga potensi untuk mengembangkan minat lebih lanjut di bidang programming.</p>
+
+            <h3>Sistem Administrasi Server</h3>
+            <p>Salah satu puncak pembelajaran di TKJ adalah <span class="highlight">sistem administrasi server</span>. Setelah memahami dasar-dasar komputer dan jaringan, kami diajak untuk mengelola sistem yang jauh lebih besar dan kompleks. Kami belajar menginstal dan mengkonfigurasi sistem operasi server, umumnya menggunakan Linux Server (misalnya Debian, CentOS) atau Windows Server. Di sinilah kami benar-benar merasakan bagaimana sebuah infrastruktur IT dioperasikan di balik layar.</p>
+            <p>Kami belajar menginstal dan mengkonfigurasi berbagai layanan server penting, seperti <span class="highlight">Web Server (Apache/Nginx)</span> untuk hosting website, <span class="highlight">DNS Server</span> untuk resolusi nama domain, <span class="highlight">DHCP Server</span> untuk alokasi IP otomatis, dan <span class="highlight">Mail Server</span> untuk layanan email. Setiap konfigurasi memerlukan ketelitian tinggi dan pemahaman mendalam tentang setiap parameter. Sedikit saja kesalahan bisa membuat layanan tidak berjalan atau bahkan menimbulkan celah keamanan. Ini melatih kami untuk menjadi sangat hati-hati dan sistematis dalam pekerjaan.</p>
+            <p>Manajemen user, hak akses, dan keamanan server adalah aspek krusial lainnya. Kami diajarkan tentang pentingnya <span class="highlight">firewall server</span>, penggunaan SSH untuk akses jarak jauh yang aman, serta pemantauan log sistem untuk mendeteksi aktivitas mencurigakan. Praktikum administrasi server ini seringkali melibatkan skenario di mana kami harus membangun sebuah jaringan kecil dengan beberapa server, mengintegrasikan semua layanan, dan memastikan semuanya berjalan dengan baik. Ini adalah pengalaman yang sangat berharga, memberikan kami gambaran nyata tentang tugas seorang administrator sistem atau jaringan di perusahaan.</p>
+            <p>Kami juga diperkenalkan pada konsep <span class="highlight">virtualisasi server</span>, yang memungkinkan sebuah server fisik menjalankan beberapa server virtual secara bersamaan. Ini adalah teknologi yang sangat umum di pusat data modern, dan memahaminya memberikan kami keunggulan kompetitif. Kemampuan untuk mengelola server dari command line tanpa antarmuka grafis adalah keterampilan yang sangat esensial dan menunjukkan tingkat penguasaan yang lebih tinggi dalam administrasi sistem.</p>
+
+            <h2>Proyek dan Praktikum: Mengubah Teori Menjadi Realita</h2>
+            <p>Materi-materi di TKJ tidak hanya diajarkan di kelas, tetapi dihidupkan melalui berbagai proyek dan praktikum. Inilah saatnya teori diubah menjadi aksi nyata, di mana setiap siswa diuji kemampuan pemecahan masalahnya. Setiap praktikum adalah sebuah laboratorium mini yang mengajarkan kita bukan hanya tentang teknologi, tetapi juga tentang kesabaran, ketelitian, dan kerja sama tim.</p>
+
+            <h3>Membangun Jaringan Skala Kecil</h3>
+            <p>Salah satu proyek paling fundamental adalah <span class="highlight">membangun jaringan skala kecil</span> di laboratorium. Ini melibatkan serangkaian langkah: mulai dari merencanakan topologi jaringan, menentukan alokasi IP address, membuat kabel UTP dengan teknik crimping, mengkonfigurasi switch untuk VLAN, hingga mengatur router untuk koneksi internet dan routing antar subnet. Proses ini seringkali memakan waktu berjam-jam, bahkan berhari-hari, dan tidak jarang kami menghadapi masalah seperti kabel yang salah crimping, IP conflict, atau konfigurasi router yang tidak tepat.</p>
+            <p>Masing-masing tantangan ini adalah bagian dari pembelajaran. Ketika sebuah kabel tidak berfungsi, kami belajar melakukan <span class="highlight">diagnosa visual</span>, memeriksa urutan warna, atau menggunakan cable tester. Ketika IP conflict terjadi, kami belajar menelusuri konfigurasi setiap perangkat. Proyek ini tidak hanya mengasah keterampilan teknis kami, tetapi juga melatih kemampuan <span class="highlight">manajemen proyek mini</span>, kerja sama tim, dan komunikasi. Kami harus berkoordinasi dengan anggota tim lain, membagi tugas, dan saling membantu ketika ada yang kesulitan. Rasa kepuasan saat seluruh jaringan berhasil berfungsi dengan baik, semua komputer bisa ping satu sama lain, dan terkoneksi ke internet, adalah momen yang tak terlupakan.</p>
+
+            <h3>Studi Kasus Troubleshooting</h3>
+            <p>Praktikum troubleshooting adalah arena di mana kami benar-benar diuji. Guru-guru sering menyiapkan skenario kerusakan yang bervariasi, mulai dari <span class="highlight">komputer tidak menyala</span>, <span class="highlight">jaringan tidak terhubung</span>, <span class="highlight">printer tidak terdeteksi</span>, hingga <span class="highlight">server yang down</span>. Kami diberi tugas untuk mendiagnosis masalah, mengidentifikasi akar penyebab, dan memberikan solusi yang tepat. Ini adalah latihan intensif untuk berpikir logis dan sistematis.</p>
+            <p>Prosesnya seringkali dimulai dengan pengumpulan informasi: apa gejala kerusakannya? Kapan ini mulai terjadi? Apakah ada perubahan konfigurasi baru-baru ini? Kemudian dilanjutkan dengan <span class="highlight">pengujian hipotesis</span>, misalnya "apakah ini masalah hardware atau software?" atau "apakah ini masalah di layer fisik atau di layer jaringan?" Kami menggunakan berbagai alat, mulai dari pengecekan fisik, perintah command prompt seperti <code>ipconfig</code>, <code>ping</code>, <code>tracert</code>, hingga software diagnostik. Pengalaman ini mengajarkan kami bahwa troubleshooting adalah seni sekaligus sains, yang membutuhkan kombinasi pengetahuan teknis, intuisi, dan metodologi.</p>
+            <p>Salah satu pelajaran terbesar dari troubleshooting adalah <span class="highlight">pentingnya dokumentasi</span>. Kami diajarkan untuk mencatat setiap langkah diagnosis dan solusi yang diterapkan, baik itu berhasil maupun gagal. Dokumentasi ini tidak hanya membantu kami belajar dari kesalahan, tetapi juga menjadi referensi berharga untuk masalah serupa di masa depan. Kemampuan troubleshooting adalah salah satu keterampilan paling berharga yang saya dapatkan dari TKJ, karena di dunia IT, masalah pasti akan selalu muncul, dan kemampuan untuk menyelesaikannya adalah kunci keberhasilan.</p>
+
+            <figure>
+                <svg width="100%" height="auto" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="50" y="50" width="80" height="80" rx="10" fill="#FFC107"/>
+                    <rect x="160" y="50" width="80" height="80" rx="10" fill="#28A745"/>
+                    <rect x="270" y="50" width="80" height="80" rx="10" fill="#007bff"/>
+                    <path d="M130 90H160" stroke="#6C757D" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M240 90H270" stroke="#6C757D" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="100" cy="90" r="15" fill="#FFFFFF" stroke="#6C757D" stroke-width="2"/>
+                    <path d="M90 90H110" stroke="#FFC107" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M100 80V100" stroke="#FFC107" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="200" cy="90" r="15" fill="#FFFFFF" stroke="#6C757D" stroke-width="2"/>
+                    <path d="M190 90H210" stroke="#28A745" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M200 80V100" stroke="#28A745" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="310" cy="90" r="15" fill="#FFFFFF" stroke="#6C757D" stroke-width="2"/>
+                    <path d="M300 90H320" stroke="#007bff" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M310 80V100" stroke="#007bff" stroke-width="2" stroke-linecap="round"/>
+                    <text x="100" y="155" font-family="Roboto" font-size="16" fill="#6C757D" text-anchor="middle">Plan</text>
+                    <text x="200" y="155" font-family="Roboto" font-size="16" fill="#6C757D" text-anchor="middle">Execute</text>
+                    <text x="310" y="155" font-family="Roboto" font-size="16" fill="#6C757D" text-anchor="middle">Test</text>
+                </svg>
+                <figcaption>Ilustrasi alur kerja proyek: merencanakan, melaksanakan, dan menguji merupakan siklus penting dalam pembelajaran.</figcaption>
+            </figure>
+
+            <h3>Proyek Akhir atau Uji Kompetensi Keahlian (UKK)</h3>
+            <p>Puncak dari seluruh pembelajaran di TKJ adalah <span class="highlight">Proyek Akhir atau Uji Kompetensi Keahlian (UKK)</span>. Ini adalah momen di mana semua pengetahuan dan keterampilan yang telah dipelajari selama bertahun-tahun diuji secara komprehensif. Skenario UKK seringkali sangat mirip dengan kasus nyata di dunia industri, misalnya membangun infrastruktur jaringan untuk sebuah kantor cabang, mengkonfigurasi server untuk melayani berbagai kebutuhan, atau mengamankan sebuah sistem dari potensi ancaman.</p>
+            <p>UKK biasanya melibatkan beberapa modul yang harus diselesaikan dalam waktu yang ditentukan, di bawah pengawasan penguji eksternal dari industri. Modul tersebut bisa meliputi perakitan PC, instalasi OS dan aplikasi, konfigurasi router dan switch (termasuk routing dan VLAN), setting server (Web server, DNS, DHCP), serta troubleshooting. Tekanan selama UKK sangat tinggi, karena ini menentukan kelulusan dan pengakuan kompetensi kami. Namun, tekanan itu justru memicu kami untuk mengeluarkan kemampuan terbaik dan bekerja dengan sangat teliti.</p>
+            <p>Pengalaman menghadapi UKK adalah simulasi berharga tentang <span class="highlight">tanggung jawab dan profesionalisme</span> di dunia kerja. Kami belajar bagaimana bekerja di bawah tekanan, mengelola waktu secara efektif, dan memastikan setiap detail konfigurasi sudah benar. Momen ketika seluruh modul berhasil diselesaikan dan dinyatakan kompeten adalah kebanggaan yang tak terhingga, sebuah bukti nyata dari semua usaha dan dedikasi yang telah kami curahkan selama di jurusan TKJ. UKK bukan hanya ujian, melainkan gerbang menuju pengakuan akan keterampilan kami di mata industri.</p>
+
+            <h2>Tantangan dan Kesulitan: Belajar dari Kegagalan</h2>
+            <p>Perjalanan di jurusan TKJ tentu tidak selalu mulus. Ada banyak tantangan dan kesulitan yang harus dihadapi, dan justru dari situlah pembelajaran paling berharga didapatkan. Setiap kegagalan, setiap error, setiap kabel yang salah pasang, adalah guru terbaik yang menempa kami menjadi individu yang lebih tangguh dan kompeten.</p>
+
+            <h3>Debugging dan Pemecahan Masalah yang Kompleks</h3>
+            <p>Salah satu tantangan terbesar adalah <span class="highlight">debugging dan pemecahan masalah (troubleshooting)</span> yang kompleks. Terkadang, sebuah konfigurasi jaringan tidak berfungsi, atau sebuah program tidak berjalan, tanpa ada pesan error yang jelas. Di sinilah kesabaran dan ketelitian kami diuji. Kami harus mulai dari awal, meninjau setiap baris konfigurasi, memeriksa setiap koneksi kabel, atau menganalisis log sistem yang panjang dan rumit. Seringkali, masalahnya sangat sepele, seperti salah ketik satu karakter pada IP address atau port yang terblokir oleh firewall. Namun, menemukan kesalahan kecil itu bisa memakan waktu berjam-jam.</p>
+            <p>Frustrasi adalah emosi yang sangat akrab di lab TKJ. Saya ingat pernah menghabiskan sepanjang hari untuk mencari tahu mengapa dua router tidak bisa saling ping, padahal semua konfigurasi terlihat benar. Setelah berulang kali mencoba dan mencari di internet, akhirnya saya menemukan bahwa ada satu perintah routing yang terlewat. Momen itu mengajarkan saya bahwa <span class="highlight">detail sekecil apa pun bisa berdampak besar</span>, dan pentingnya memeriksa ulang setiap langkah dengan cermat. Kemampuan untuk tetap tenang di bawah tekanan, berpikir logis, dan tidak mudah menyerah adalah hasil tempaan dari pengalaman debugging yang tak terhitung jumlahnya.</p>
+            <p>Guru-guru kami selalu mendorong untuk mencoba <span class="highlight">berbagai pendekatan</span> saat troubleshooting, dari yang paling sederhana hingga yang paling kompleks. Mulai dari "apakah sudah dicolok?" hingga "apakah ada masalah di lapisan OSI ke-7?" Mereka juga mengajarkan pentingnya <span class="highlight">riset mandiri</span>—mencari solusi di forum online, dokumentasi resmi, atau buku. Ini membentuk kebiasaan belajar seumur hidup, karena di dunia IT, teknologi terus berkembang, dan kemampuan untuk mencari solusi sendiri adalah keterampilan yang sangat esensial.</p>
+
+            <h3>Memahami Konsep yang Abstrak</h3>
+            <p>Beberapa konsep di TKJ, terutama di bidang jaringan, bisa terasa sangat abstrak. Misalnya, memahami <span class="highlight">bagaimana paket data bergerak melalui jaringan</span>, bagaimana routing table dibangun, atau bagaimana firewall memutuskan apakah sebuah paket diizinkan atau ditolak. Konsep-konsep ini tidak bisa disentuh secara fisik, sehingga membutuhkan daya imajinasi dan pemahaman yang kuat terhadap diagram dan simulasi.</p>
+            <p>Pada awalnya, saya sering merasa kesulitan untuk menghubungkan teori-teori ini dengan apa yang terjadi di dunia nyata. Namun, dengan bantuan simulasi jaringan seperti Cisco Packet Tracer, dan praktik langsung dengan perangkat fisik, perlahan-lahan saya mulai bisa memvisualisasikan alur data tersebut. Diskusi dengan teman sekelas dan bertanya langsung kepada guru juga sangat membantu dalam memperjelas konsep-konsep yang sulit. Ini mengajarkan saya pentingnya <span class="highlight">memecah masalah besar menjadi bagian-bagian kecil</span> dan memahami setiap bagian secara terpisah sebelum menyatukannya.</p>
+            <p>Ada juga konsep-konsep seperti <span class="highlight">subnetting</span> yang membutuhkan pemahaman matematika biner yang kuat. Pada awalnya, ini terasa seperti teka-teki yang mustahil dipecahkan. Namun, dengan latihan berulang dan berbagai metode visualisasi, saya akhirnya bisa menguasainya. Kesulitan ini mengajarkan saya bahwa kadang-kadang, kita perlu <span class="highlight">berhenti sejenak, mengambil nafas, dan mencoba pendekatan yang berbeda</span> untuk memahami sesuatu. Ini juga menumbuhkan rasa percaya diri bahwa tidak ada konsep yang terlalu sulit untuk dipelajari jika kita memiliki tekad dan strategi yang tepat.</p>
+
+            <h3>Tekanan Waktu dan Prioritas</h3>
+            <p>Dalam proyek-proyek dan praktikum yang memiliki tenggat waktu, kami sering menghadapi <span class="highlight">tekanan waktu yang signifikan</span>. Misalnya, saat UKK atau proyek kelompok, di mana kami harus menyelesaikan serangkaian tugas dalam waktu yang terbatas. Ini melatih kami untuk <span class="highlight">mengatur prioritas</span>, membagi tugas dengan anggota tim, dan bekerja secara efisien di bawah tekanan.</p>
+            <p>Saya ingat pernah begadang di lab untuk menyelesaikan konfigurasi server yang harus diserahkan keesokan harinya. Meskipun melelahkan, pengalaman itu mengajarkan saya tentang <span class="highlight">manajemen waktu yang efektif</span> dan pentingnya memulai pekerjaan jauh sebelum tenggat waktu. Ini juga menyoroti pentingnya <span class="highlight">perencanaan yang matang</span> sebelum memulai sebuah proyek. Tanpa perencanaan yang jelas, risiko kegagalan atau keterlambatan akan semakin besar. Kesulitan ini, meskipun stres, sebenarnya adalah pelatihan yang sangat berharga untuk dunia kerja nyata, di mana tenggat waktu adalah hal yang lumrah.</p>
+            <p>Di dunia profesional, kemampuan untuk mengelola waktu dan memprioritaskan tugas adalah keterampilan lunak yang sangat dicari. Jurusan TKJ secara tidak langsung telah mempersiapkan kami untuk menghadapi lingkungan kerja yang serba cepat dan menuntut, mengajarkan kami untuk bekerja dengan disiplin dan fokus. Setiap tantangan adalah simulasi kecil dari apa yang akan kami hadapi nanti, dan setiap keberhasilan mengatasi tantangan tersebut adalah bekal berharga untuk masa depan.</p>
+
+            <h2>Momen Berkesan dan Pencapaian di TKJ</h2>
+            <p>Di tengah berbagai tantangan, ada banyak momen berkesan dan pencapaian yang membuat perjalanan di TKJ menjadi sangat berarti. Momen-momen ini tidak hanya tentang keberhasilan teknis, tetapi juga tentang pertumbuhan pribadi dan ikatan persahabatan.</p>
+
+            <h3>Berhasil Membangun Jaringan dari Nol</h3>
+            <p>Salah satu momen paling berkesan adalah ketika <span class="highlight">kami berhasil membangun sebuah jaringan lokal dari nol</span>, mulai dari crimping kabel, memasang perangkat, mengkonfigurasi IP address, hingga memastikan semua komputer bisa saling terhubung dan mengakses internet. Proses ini adalah kolaborasi tim yang intens, di mana setiap anggota memiliki perannya masing-masing. Ada yang fokus pada kabelisasi, ada yang pada konfigurasi switch, ada pula yang pada router. Ketika semua bagian bersatu dan jaringan berfungsi sempurna, rasanya seperti kami telah menciptakan sesuatu yang hidup.</p>
+            <p>Momen <span class="highlight">"ping berhasil!"</span> atau <span class="highlight">"sudah bisa browsing!"</span> selalu diiringi dengan sorakan kegembiraan dan tepuk tangan. Ini adalah bukti nyata bahwa teori yang kami pelajari benar-benar bisa diterapkan. Keberhasilan ini tidak hanya memberikan kepuasan teknis, tetapi juga memperkuat rasa percaya diri dan semangat juang kami. Ini adalah pengalaman yang mengajarkan bahwa dengan kerja sama tim dan ketelitian, hal yang rumit pun bisa diwujudkan.</p>
+            <p>Setiap proyek pembangunan jaringan juga menjadi ajang untuk bereksperimen. Kami tidak hanya mengikuti petunjuk, tetapi juga mencoba konfigurasi alternatif, menguji batasan, dan memahami mengapa satu pendekatan lebih baik dari yang lain. Inilah esensi dari pembelajaran di TKJ: tidak hanya menghafal, tetapi memahami, mencoba, dan berinovasi. Pengalaman ini membentuk dasar bagi kami untuk tidak takut menghadapi infrastruktur jaringan yang lebih besar dan kompleks di masa depan.</p>
+
+            <h3>Memecahkan Masalah yang Sulit</h3>
+            <p>Ada kepuasan tersendiri ketika <span class="highlight">berhasil memecahkan masalah teknis yang sangat sulit</span>, yang bahkan mungkin membuat guru kami mengerutkan dahi. Saya ingat pernah ada kasus komputer lab yang tiba-tiba tidak bisa masuk ke sistem operasi setelah dimatikan paksa. Kami sudah mencoba berbagai cara, mulai dari safe mode hingga repair disk, namun tidak ada yang berhasil. Akhirnya, setelah berjam-jam mencoba berbagai perintah di command prompt recovery, saya berhasil menemukan file sistem yang korup dan memperbaikinya. Ketika komputer itu kembali booting normal, rasanya seperti menemukan harta karun.</p>
+            <p>Momen-momen seperti ini adalah bukti bahwa <span class="highlight">ketekunan dan kemampuan riset mandiri</span> sangatlah penting. Ini juga mengajarkan bahwa di dunia IT, seringkali tidak ada jawaban tunggal, dan kita perlu bereksperimen serta mencoba berbagai solusi. Keberhasilan dalam memecahkan masalah sulit ini tidak hanya meningkatkan kepercayaan diri saya, tetapi juga mendapatkan pengakuan dari guru dan teman-teman. Ini menegaskan bahwa setiap jam yang dihabiskan untuk belajar dan berlatih tidak akan sia-sia.</p>
+            <p>Setiap pengalaman troubleshooting yang berhasil juga menjadi bekal mental. Kami belajar bahwa di balik setiap kegagalan dan kesalahan, ada peluang untuk belajar sesuatu yang baru. Rasa takut akan error perlahan-lahan tergantikan dengan rasa penasaran untuk menemukan solusinya. Ini adalah mentalitas yang sangat berharga untuk siapa pun yang ingin berkarier di bidang teknologi, di mana masalah adalah bagian tak terpisahkan dari pekerjaan.</p>
+
+            <figure>
+                <svg width="100%" height="auto" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="50" y="50" width="300" height="100" rx="10" fill="#E6F2FF"/>
+                    <rect x="65" y="65" width="270" height="70" rx="5" fill="#FFFFFF"/>
+                    <path d="M70 75H330" stroke="#007bff" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M70 90H330" stroke="#28A745" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M70 105H330" stroke="#FFC107" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M70 120H330" stroke="#17A2B8" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="80" cy="75" r="5" fill="#007bff"/>
+                    <circle cx="80" cy="90" r="5" fill="#28A745"/>
+                    <circle cx="80" cy="105" r="5" fill="#FFC107"/>
+                    <circle cx="80" cy="120" r="5" fill="#17A2B8"/>
+                    <text x="200" y="80" font-family="Roboto" font-size="20" fill="#007bff" text-anchor="middle">Network Setup Complete!</text>
+                    <text x="200" y="100" font-family="Roboto" font-size="20" fill="#28A745" text-anchor="middle">Server Online!</text>
+                    <text x="200" y="120" font-family="Roboto" font-size="20" fill="#FFC107" text-anchor="middle">Trouble Solved!</text>
+                </svg>
+                <figcaption>Visualisasi keberhasilan dalam proyek jaringan dan pemecahan masalah yang sulit, sebuah indikator pencapaian.</figcaption>
+            </figure>
+
+            <h3>Pengakuan dari Guru dan Teman</h3>
+            <p>Salah satu reward yang tak kalah penting adalah <span class="highlight">pengakuan dari guru dan teman-teman</span>. Ketika saya berhasil membantu teman yang kesulitan dalam sebuah praktikum, atau ketika guru memberikan pujian atas solusi yang saya temukan, itu adalah dorongan moral yang sangat besar. Ini bukan hanya tentang nilai, tetapi tentang merasa dihargai atas kontribusi dan kemampuan yang dimiliki.</p>
+            <p>Lingkungan belajar di TKJ seringkali sangat kolaboratif. Kami saling membantu, saling mengajari, dan saling mendukung. Ikatan persahabatan yang terjalin di lab, saat kami begadang bersama mencoba memecahkan masalah atau mempersiapkan proyek, adalah sesuatu yang tak terlupakan. Kami belajar bahwa <span class="highlight">bekerja sama adalah kunci untuk mengatasi tantangan yang lebih besar</span>. Pengakuan dari teman-teman yang melihat usaha dan dedikasi kami adalah pendorong semangat yang tak kalah penting dari nilai akademis.</p>
+            <p>Pujian dari guru juga menjadi validasi bahwa kami berada di jalur yang benar dan bahwa usaha kami membuahkan hasil. Guru-guru di TKJ tidak hanya mengajar, tetapi juga menjadi mentor yang membimbing kami melalui setiap kesulitan. Mereka mendorong kami untuk berpikir di luar kotak, untuk tidak takut mencoba, dan untuk selalu ingin tahu. Pengakuan ini memberikan motivasi untuk terus belajar dan mengembangkan diri, menyadari bahwa setiap keterampilan yang kami dapatkan memiliki nilai dan dampak positif.</p>
+
+            <h2>Pengembangan Diri: Soft Skills yang Terbentuk di TKJ</h2>
+            <p>Jurusan TKJ tidak hanya mengajarkan keterampilan teknis (hard skills), tetapi juga secara signifikan mengembangkan berbagai keterampilan lunak (soft skills) yang krusial untuk kehidupan profesional dan pribadi. Keterampilan-keterampilan ini seringkali terbentuk secara tidak langsung melalui interaksi sehari-hari, proyek kelompok, dan menghadapi tantangan di lab.</p>
+
+            <h3>Kemampuan Problem-Solving dan Berpikir Kritis</h3>
+            <p>Ini adalah salah satu soft skill paling fundamental yang diasah di TKJ. Setiap praktikum, setiap error, dan setiap proyek adalah latihan intensif untuk <span class="highlight">kemampuan problem-solving</span>. Kami diajarkan untuk tidak panik saat menghadapi masalah, tetapi untuk menganalisisnya secara sistematis. Mulai dari mengidentifikasi gejala, merumuskan hipotesis tentang penyebab, menguji hipotesis tersebut, hingga menerapkan solusi dan memverifikasi hasilnya.</p>
+            <p><span class="highlight">Berpikir kritis</span> juga menjadi kebiasaan. Kami tidak hanya menerima informasi mentah, tetapi selalu mempertanyakan "mengapa ini terjadi?" atau "apakah ada cara yang lebih baik?" Ketika sebuah konfigurasi tidak berhasil, kami harus berpikir di luar kebiasaan, mencari tahu mengapa pendekatan standar tidak bekerja, dan mencari alternatif. Latihan terus-menerus dalam menghadapi berbagai skenario masalah, mulai dari hardware yang tidak terdeteksi hingga jaringan yang tidak terkoneksi, membentuk pola pikir yang logis dan analitis.</p>
+            <p>Kemampuan ini sangat berharga tidak hanya di bidang IT, tetapi juga di setiap aspek kehidupan. Di dunia kerja, perusahaan mencari individu yang tidak hanya bisa mengikuti perintah, tetapi juga bisa mengidentifikasi masalah, menganalisis situasi, dan menemukan solusi inovatif. TKJ telah memberikan fondasi yang kuat untuk mengembangkan kemampuan ini, melatih kami untuk selalu mencari tahu akar permasalahan daripada hanya mengatasi gejalanya.</p>
+
+            <h3>Kerja Sama Tim dan Komunikasi Efektif</h3>
+            <p>Banyak proyek di TKJ yang bersifat kelompok, sehingga <span class="highlight">kerja sama tim</span> menjadi keharusan. Kami belajar bagaimana membagi tugas berdasarkan kekuatan masing-masing anggota, bagaimana mengintegrasikan pekerjaan individu menjadi satu kesatuan, dan bagaimana mengatasi konflik atau perbedaan pendapat yang mungkin muncul dalam tim. Pengalaman bekerja sama dalam membangun jaringan atau mengkonfigurasi server secara kolektif mengajarkan kami pentingnya saling mendukung dan berkomunikasi secara terbuka.</p>
+            <p><span class="highlight">Komunikasi efektif</span> juga sangat ditekankan. Kami harus bisa menjelaskan masalah teknis kepada anggota tim lain dengan jelas, memberikan instruksi yang tepat, dan mendengarkan masukan dari orang lain. Saat presentasi proyek, kami harus bisa menjelaskan konsep teknis yang kompleks kepada audiens yang mungkin tidak memiliki latar belakang yang sama. Ini melatih kami untuk mengartikulasikan ide dengan baik, baik secara lisan maupun tertulis, sebuah keterampilan yang sangat penting di lingkungan profesional.</p>
+            <p>Di dunia nyata, hampir tidak ada pekerjaan yang bisa dilakukan sendirian. Keterampilan berkolaborasi dan berkomunikasi adalah jembatan yang menghubungkan hard skill dengan keberhasilan proyek. TKJ, dengan fokusnya pada praktikum kelompok, secara efektif menjadi arena pelatihan untuk mengembangkan soft skill ini, mengubah kami dari individu yang hanya menguasai teknologi menjadi anggota tim yang produktif dan komunikatif.</p>
+
+            <h3>Disiplin, Ketelitian, dan Kesabaran</h3>
+            <p>Dalam dunia IT, terutama di bidang jaringan dan server, <span class="highlight">disiplin dan ketelitian</span> adalah kunci. Satu kesalahan kecil dalam konfigurasi bisa menyebabkan seluruh sistem tidak berfungsi atau bahkan menimbulkan celah keamanan. Jurusan TKJ mengajarkan kami untuk bekerja dengan sangat cermat, memeriksa setiap detail, dan tidak terburu-buru. Kami belajar bahwa proses yang lambat dan teliti lebih baik daripada cepat tapi penuh kesalahan.</p>
+            <p><span class="highlight">Kesabaran</span> adalah virtus lain yang diasah. Troubleshooting seringkali membutuhkan waktu yang sangat lama, dengan banyak percobaan dan kegagalan. Kami belajar untuk tidak mudah menyerah, untuk mencoba lagi dan lagi hingga masalah terpecahkan. Rasa frustrasi harus diatasi dengan ketenangan dan ketekunan. Pengalaman ini membentuk mentalitas yang tidak mudah putus asa, sebuah aset berharga dalam menghadapi tantangan apa pun.</p>
+            <p>Kedisiplinan juga terlihat dalam kebiasaan mendokumentasikan setiap langkah kerja, membersihkan area kerja setelah praktikum, dan mengikuti prosedur operasional standar. Semua ini adalah bagian dari pelatihan untuk menjadi seorang profesional IT yang bertanggung jawab dan handal. Soft skill ini mungkin tidak terlihat secara langsung di sertifikat kelulusan, tetapi dampaknya akan sangat terasa dalam karier dan kehidupan pribadi.</p>
+
+            <h2>Relevansi TKJ di Era Digital dan Masa Depan</h2>
+            <p>Di tengah pesatnya perkembangan teknologi dan digitalisasi di segala sektor, relevansi jurusan TKJ semakin meningkat. Lulusan TKJ memiliki bekal keterampilan yang sangat dibutuhkan untuk menghadapi tantangan dan peluang di era digital ini, serta membangun fondasi untuk karier yang berkelanjutan.</p>
+
+            <h3>Peluang Karier yang Luas</h3>
+            <p>Lulusan TKJ memiliki <span class="highlight">peluang karier yang sangat luas</span>. Beberapa di antaranya adalah:</p>
+            <ul>
+                <li><strong>Teknisi Komputer dan Jaringan:</strong> Melakukan instalasi, perawatan, dan perbaikan perangkat keras dan lunak komputer serta infrastruktur jaringan. Ini adalah peran yang sangat fundamental dan selalu dibutuhkan di berbagai industri.</li>
+                <li><strong>IT Support/Helpdesk:</strong> Memberikan dukungan teknis kepada pengguna, baik dalam skala kecil maupun besar, membantu memecahkan masalah sehari-hari yang berkaitan dengan teknologi. Keterampilan komunikasi dan problem-solving sangat penting di sini.</li>
+                <li><strong>Administrator Jaringan:</strong> Merancang, mengimplementasikan, dan mengelola infrastruktur jaringan yang kompleks, memastikan konektivitas yang stabil dan aman. Peran ini membutuhkan pemahaman mendalam tentang routing, switching, dan keamanan jaringan.</li>
+                <li><strong>Administrator Sistem/Server:</strong> Mengelola server dan layanan IT, memastikan ketersediaan dan performa sistem yang optimal. Ini melibatkan instalasi, konfigurasi, pemantauan, dan pemeliharaan sistem operasi server dan aplikasi.</li>
+                <li><strong>Spesialis Keamanan Siber (Entry-Level):</strong> Dengan dasar keamanan jaringan yang kuat, lulusan TKJ bisa melanjutkan studi atau pelatihan untuk menjadi spesialis keamanan siber, menganalisis kerentanan dan melindungi sistem dari serangan.</li>
+                <li><strong>Wirausahawan di Bidang IT:</strong> Membuka usaha sendiri di bidang jasa perbaikan komputer, instalasi jaringan, atau konsultasi IT. Keterampilan teknis dan kemampuan berwirausaha dapat menjadi kombinasi yang sangat kuat.</li>
+            </ul>
+            <p>Peluang ini terus berkembang seiring dengan munculnya teknologi baru seperti cloud computing, IoT (Internet of Things), dan artificial intelligence, yang semuanya membutuhkan fondasi jaringan dan infrastruktur IT yang kuat.</p>
+
+            <h3>Fondasi untuk Pendidikan Lebih Lanjut</h3>
+            <p>Jurusan TKJ juga merupakan <span class="highlight">fondasi yang sangat baik untuk melanjutkan pendidikan ke jenjang yang lebih tinggi</span>. Banyak lulusan TKJ yang melanjutkan ke perguruan tinggi mengambil jurusan seperti Teknik Informatika, Ilmu Komputer, Sistem Informasi, atau Teknik Jaringan. Dengan bekal praktikum dan pemahaman hardware/software yang kuat dari TKJ, mereka seringkali memiliki keunggulan dibandingkan mahasiswa dari jurusan lain.</p>
+            <p>Pengalaman langsung dengan perangkat keras dan konsep jaringan membuat materi kuliah di perguruan tinggi menjadi lebih mudah dicerna. Misalnya, saat mempelajari arsitektur komputer atau mata kuliah jaringan yang lebih mendalam, lulusan TKJ sudah memiliki gambaran nyata tentang bagaimana semua itu bekerja di lapangan. Ini tidak hanya membantu dalam perkuliahan, tetapi juga dalam memilih spesialisasi yang lebih sesuai dengan minat dan passion mereka, apakah itu di bidang pengembangan perangkat lunak, keamanan siber, data science, atau arsitektur cloud.</p>
+
+            <figure>
+                <svg width="100%" height="auto" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="50" y="30" width="100" height="100" rx="10" fill="#E6F2FF"/>
+                    <rect x="180" y="30" width="100" height="100" rx="10" fill="#E6F2FF"/>
+                    <rect x="310" y="30" width="100" height="100" rx="10" fill="#E6F2FF"/>
+                    <path d="M100 130L100 160C100 170 110 180 120 180H280C290 180 300 170 300 160L300 130" stroke="#007bff" stroke-width="3"/>
+                    <text x="100" y="85" font-family="Roboto" font-size="24" fill="#007bff" text-anchor="middle">JOB</text>
+                    <text x="230" y="85" font-family="Roboto" font-size="24" fill="#28A745" text-anchor="middle">UNI</text>
+                    <text x="360" y="85" font-family="Roboto" font-size="24" fill="#17A2B8" text-anchor="middle">ENT</text>
+                    <text x="100" y="155" font-family="Roboto" font-size="16" fill="#6C757D" text-anchor="middle">Career Paths</text>
+                    <text x="230" y="155" font-family="Roboto" font-size="16" fill="#6C757D" text-anchor="middle">Further Education</text>
+                    <text x="360" y="155" font-family="Roboto" font-size="16" fill="#6C757D" text-anchor="middle">Entrepreneurship</text>
+                </svg>
+                <figcaption>Berbagai jalur masa depan setelah menyelesaikan pendidikan di jurusan TKJ.</figcaption>
+            </figure>
+
+            <h3>Adaptasi dengan Teknologi Baru</h3>
+            <p>Salah satu pelajaran terbesar dari TKJ adalah bahwa <span class="highlight">teknologi tidak pernah berhenti berkembang</span>. Apa yang dipelajari hari ini mungkin sudah usang besok. Oleh karena itu, TKJ tidak hanya mengajarkan "apa" tetapi juga "bagaimana" cara belajar. Kami dilatih untuk menjadi pembelajar seumur hidup, selalu ingin tahu tentang teknologi terbaru, dan memiliki kemampuan untuk beradaptasi dengan cepat.</p>
+            <p>Kemampuan untuk membaca dokumentasi teknis, mencari informasi di internet, dan belajar mandiri adalah bekal tak ternilai untuk menghadapi dunia IT yang dinamis. Lulusan TKJ dibiasakan untuk <span class="highlight">riset dan eksperimen</span>, yang merupakan kunci untuk tetap relevan di industri yang berubah dengan cepat. Baik itu mempelajari framework pemrograman baru, teknologi cloud yang sedang tren, atau protokol jaringan yang lebih efisien, fondasi dari TKJ memberikan kepercayaan diri untuk terus menjelajahi hal-hal baru.</p>
+            <p>Di era digital, inovasi adalah konstan. Lulusan TKJ, dengan pola pikir problem-solving dan kemauan untuk belajar, berada di posisi yang sangat baik untuk tidak hanya mengikuti perubahan tetapi juga menjadi bagian dari inovasi itu sendiri. Keterampilan yang didapatkan dari TKJ adalah landasan yang kokoh untuk membangun karier yang sukses dan relevan di masa depan yang terus digital.</p>
+
+            <h2>Tips untuk Calon Siswa TKJ: Persiapan Menuju Petualangan IT</h2>
+            <p>Bagi Anda yang tertarik untuk memilih jurusan Teknik Komputer dan Jaringan, ada beberapa tips yang bisa membantu Anda memaksimalkan pengalaman belajar dan mempersiapkan diri menghadapi petualangan di dunia IT. Memilih TKJ adalah langkah besar, dan dengan persiapan yang tepat, Anda bisa menjadikan pengalaman ini sangat berharga.</p>
+
+            <h3>Kembangkan Rasa Ingin Tahu dan Semangat Belajar</h3>
+            <p>Fondasi utama untuk sukses di TKJ adalah <span class="highlight">rasa ingin tahu yang besar dan semangat belajar yang tak pernah padam</span>. Teknologi terus berubah, jadi kemampuan untuk selalu penasaran tentang bagaimana sesuatu bekerja dan kemauan untuk terus belajar hal-hal baru adalah kunci. Jangan takut untuk bertanya "mengapa?" atau "bagaimana?" bahkan untuk hal-hal yang terlihat sepele. Rasa ingin tahu akan mendorong Anda untuk menggali lebih dalam dan memahami konsep secara utuh.</p>
+            <p>Jadikan belajar sebagai hobi, bukan hanya kewajiban. Luangkan waktu di luar jam pelajaran untuk membaca artikel teknologi, menonton tutorial online, atau bahkan hanya mencoba-coba konfigurasi di komputer Anda sendiri. Semakin Anda menikmati proses belajarnya, semakin mudah Anda menyerap informasi dan mengembangkan keterampilan. Di TKJ, ada begitu banyak hal yang bisa dipelajari, mulai dari perakitan hardware, sistem operasi, hingga jaringan dan server. Setiap topik menawarkan kesempatan baru untuk memperluas wawasan Anda.</p>
+            <p>Ingatlah bahwa setiap error atau kegagalan adalah bagian dari proses belajar. Jangan mudah menyerah. Alih-alih merasa frustrasi, anggaplah setiap tantangan sebagai teka-teki yang menunggu untuk dipecahkan. Sikap positif terhadap pembelajaran ini akan sangat membantu Anda melewati momen-momen sulit dan menjadikannya pengalaman yang berharga.</p>
+
+            <h3>Jangan Takut Kotor dan Bersiap untuk Praktikum</h3>
+            <p>TKJ adalah jurusan yang sangat menekankan <span class="highlight">praktikum</span>. Anda tidak hanya akan belajar teori di kelas, tetapi juga akan langsung berinteraksi dengan perangkat keras, kabel, dan berbagai alat. Jadi, bersiaplah untuk "kotor," dalam artian Anda akan sering membongkar komputer, memasang kabel, dan mengutak-atik perangkat jaringan. Ini adalah bagian paling menarik dari jurusan ini, karena di sinilah Anda bisa melihat teori menjadi praktik.</p>
+            <p>Manfaatkan setiap kesempatan praktikum dengan sebaik-baiknya. Jangan hanya menjadi penonton, tetapi aktif terlibat dalam setiap langkah. Coba lakukan sendiri, meskipun Anda merasa tidak yakin. Kesalahan adalah bagian dari pembelajaran. Dengan melakukan sendiri, Anda akan mendapatkan pemahaman yang jauh lebih dalam dan keterampilan yang lebih mantap daripada hanya melihat teman Anda melakukannya. Praktikum adalah kesempatan emas untuk menguji batas kemampuan Anda dan memvalidasi pemahaman teoritis.</p>
+            <p>Belajar dari kesalahan adalah hal yang paling penting. Ketika Anda melakukan kesalahan dalam praktikum, itu bukan kegagalan, melainkan peluang untuk mengidentifikasi apa yang salah dan belajar cara memperbaikinya. Guru-guru di TKJ biasanya sangat mendukung eksperimen dan kesalahan yang jujur dalam proses belajar. Jadi, jangan ragu untuk mencoba hal-hal baru dan berani menghadapi tantangan di lab.</p>
+
+            <h3>Asah Kemampuan Logika dan Pemecahan Masalah</h3>
+            <p>Dunia IT, terutama di TKJ, sangat mengandalkan <span class="highlight">logika dan pemecahan masalah (problem-solving)</span>. Kemampuan untuk menganalisis sebuah masalah, memecahnya menjadi bagian-bagian yang lebih kecil, dan menemukan solusi secara sistematis adalah keterampilan yang harus Anda asah. Ini bukan hanya tentang menghafal perintah atau prosedur, tetapi tentang memahami alur berpikir di baliknya.</p>
+            <p>Latihlah diri Anda dengan memecahkan teka-teki, bermain game logika, atau bahkan hanya mencoba memahami mengapa aplikasi di smartphone Anda berperilaku aneh. Semakin sering Anda melatih otak Anda untuk berpikir logis, semakin mudah Anda akan mengatasi masalah teknis yang rumit di TKJ. Ingatlah bahwa troubleshooting adalah seni, dan untuk menjadi ahli, Anda perlu banyak berlatih.</p>
+            <p>Selain itu, penting juga untuk belajar <span class="highlight">berpikir kritis</span>. Jangan langsung percaya pada solusi pertama yang Anda temukan di internet. Selalu pertanyakan mengapa solusi itu bekerja, apakah ada efek sampingnya, atau apakah ada solusi lain yang lebih baik. Sikap kritis ini akan membantu Anda menjadi seorang profesional IT yang lebih mandiri dan inovatif di masa depan, tidak hanya sekadar mengikuti petunjuk tanpa pemahaman mendalam.</p>
+
+            <h3>Bangun Jaringan dan Jangan Ragu Bertanya</h3>
+            <p>Lingkungan di TKJ seringkali sangat kolaboratif. <span class="highlight">Bangun jaringan pertemanan</span> dengan teman sekelas Anda, karena mereka akan menjadi sumber belajar dan dukungan yang tak ternilai. Anda bisa belajar banyak dari diskusi dengan teman, berbagi pengalaman saat praktikum, atau bahkan bekerja sama dalam proyek kelompok. Setiap orang memiliki kekuatan dan kelemahan masing-masing, dan dengan bekerja sama, Anda bisa saling melengkapi.</p>
+            <p>Yang tak kalah penting adalah <span class="highlight">jangan pernah ragu untuk bertanya</span>. Jika ada konsep yang tidak Anda pahami, atau jika Anda stuck dalam sebuah masalah, tanyakan kepada guru atau teman yang lebih tahu. Tidak ada yang salah dengan tidak tahu, yang salah adalah tidak mau belajar. Guru-guru di TKJ biasanya sangat antusias untuk membantu siswa yang aktif bertanya dan menunjukkan minat belajar. Mereka ada untuk membimbing Anda.</p>
+            <p>Memiliki mentor, baik itu guru senior atau kakak kelas yang sudah lulus, juga bisa sangat membantu. Mereka bisa memberikan wawasan tentang dunia kerja, memberikan tips praktis, atau bahkan membantu Anda menemukan peluang magang atau pekerjaan. Jaringan yang Anda bangun selama di TKJ tidak hanya bermanfaat untuk saat ini, tetapi juga bisa menjadi koneksi berharga di masa depan karier Anda.</p>
+
+            <h3>Fokus pada Pemahaman Konsep, Bukan Hanya Hafalan</h3>
+            <p>Mungkin godaan terbesar dalam belajar di TKJ adalah <span class="highlight">hanya menghafal perintah atau prosedur</span> tanpa memahami konsep di baliknya. Ini adalah pendekatan yang berbahaya, karena teknologi terus berubah. Jika Anda hanya menghafal, Anda akan kesulitan beradaptasi ketika ada teknologi baru muncul.</p>
+            <p>Alih-alih menghafal, usahakan untuk <span class="highlight">memahami "mengapa" sebuah perintah bekerja seperti itu</span>, atau "bagaimana" sebuah protokol jaringan berinteraksi. Ketika Anda memahami konsep dasarnya, Anda akan bisa mengaplikasikannya pada berbagai skenario, bahkan jika perangkat atau software yang digunakan berbeda. Misalnya, memahami konsep subnetting akan jauh lebih berguna daripada sekadar menghafal tabel IP address. Dengan pemahaman konsep yang kuat, Anda akan menjadi seorang teknisi yang fleksibel dan adaptif.</p>
+            <p>Luangkan waktu untuk membaca dokumentasi, mencari tahu lebih dalam tentang sebuah teknologi, dan mencoba menjelaskannya kepada orang lain. Jika Anda bisa menjelaskan sebuah konsep dengan kata-kata Anda sendiri kepada seseorang yang tidak tahu apa-apa tentang IT, itu berarti Anda benar-benar memahaminya. Fokus pada pemahaman ini akan menjadi investasi terbaik untuk masa depan karier Anda di dunia teknologi yang terus berkembang.</p>
+
+            <h2>Kesimpulan: Sebuah Perjalanan Transformasi</h2>
+            <p>Pengalaman di jurusan Teknik Komputer dan Jaringan (TKJ) lebih dari sekadar pendidikan formal; ini adalah sebuah perjalanan transformasi yang membentuk individu menjadi seorang pemikir logis, pemecah masalah yang handal, dan profesional yang siap menghadapi tantangan di era digital. Dari pertama kali mengenal komponen komputer hingga berhasil membangun infrastruktur jaringan yang kompleks, setiap langkah di TKJ adalah pembelajaran berharga.</p>
+            <p>Kami belajar bahwa dunia teknologi adalah tentang <span class="highlight">detail, ketelitian, dan ketekunan</span>. Setiap baris kode, setiap koneksi kabel, dan setiap konfigurasi memiliki dampak signifikan. Kami ditempa untuk tidak mudah menyerah saat menghadapi masalah, melainkan melihatnya sebagai peluang untuk belajar dan tumbuh. Kemampuan troubleshooting yang diasah di lab-lab TKJ adalah bekal tak ternilai yang akan selalu relevan, tidak hanya di bidang IT tetapi juga di berbagai aspek kehidupan.</p>
+            <p>Lebih dari sekadar hard skill, TKJ juga mengasah soft skill yang esensial: <span class="highlight">kerja sama tim, komunikasi, berpikir kritis, dan manajemen waktu</span>. Ini adalah keterampilan yang membuat lulusan TKJ tidak hanya kompeten secara teknis, tetapi juga menjadi anggota tim yang efektif dan pemimpin yang potensial. Ikatan persahabatan dan dukungan antar sesama siswa dan guru juga menjadi bagian tak terpisahkan dari pengalaman ini, menciptakan lingkungan belajar yang inspiratif.</p>
+            <p>Dengan peluang karier yang luas dan fondasi yang kuat untuk pendidikan lebih lanjut, jurusan TKJ benar-benar mempersiapkan siswa untuk menjadi individu yang adaptif dan inovatif di masa depan yang serba digital. Jika Anda memiliki rasa ingin tahu yang besar tentang teknologi, suka memecahkan masalah, dan siap untuk belajar secara praktik, maka jurusan TKJ adalah pilihan yang sangat tepat untuk memulai petualangan Anda di dunia IT.</p>
+            <p>Pengalaman ini telah mengubah cara saya memandang teknologi; dari sekadar alat menjadi sebuah ekosistem kompleks yang penuh potensi dan tantangan. Dan bagi siapa pun yang siap untuk menyelami kedalamannya, dunia TKJ akan menawarkan sebuah petualangan yang tak hanya mendidik, tetapi juga sangat memuaskan dan mengubah hidup.</p>
+        </main>
+    </div>
+<div class='related-posts'><h3>Related Posts</h3><ul><li><a href="/pengalaman-kerja-experience-adalah">Pengalaman Kerja Experience Adalah</a></li>
+<li><a href="/pengalaman-waktu-mpls">Pengalaman Waktu Mpls</a></li>
+<li><a href="/cv-pengalaman-kerja-di-restoran">Cv Pengalaman Kerja Di Restoran</a></li>
+<li><a href="/pengalaman-indrawi-adalah">Pengalaman Indrawi Adalah</a></li>
+<li><a href="/pengalaman-kerja-non-formal">Pengalaman Kerja Non Formal</a></li>
+<li><a href="/pengalaman-organisasi-lpdp">Pengalaman Organisasi Lpdp</a></li>
+<li><a href="/contoh-cv-pengalaman-kerja-di-konter-hp">Contoh Cv Pengalaman Kerja Di Konter Hp</a></li>
+<li><a href="/pengalaman-mematikan-saraf-gigi">Pengalaman Mematikan Saraf Gigi</a></li>
+<li><a href="/pengalaman-kerja">Pengalaman Kerja</a></li>
+<li><a href="/contoh-pengalaman-berorganisasi-guru-penggerak">Contoh Pengalaman Berorganisasi Guru Penggerak</a></li></ul></div>
+<script src="/ik.js"></script>
+</body>
+</html>
